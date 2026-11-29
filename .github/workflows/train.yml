@@ -16,7 +16,7 @@ on:
         default: incremental
       steps:
         description: '学習ステップ数（1〜16000）'
-        default: '1500'
+        default: '3000'
         type: string
   schedule:
     # 月曜朝（日本時間）。ChatGPTによる教材生成とは別の、待機データの処理です。
@@ -58,7 +58,7 @@ jobs:
       - name: 候補モデルの学習と比較
         env:
           TRAIN_MODE: ${{ inputs.mode || 'incremental' }}
-          TRAIN_STEPS: ${{ inputs.steps || '1500' }}
+          TRAIN_STEPS: ${{ inputs.steps || '3000' }}
         run: python -m scripts.train_candidate --mode "$TRAIN_MODE" --steps "$TRAIN_STEPS"
       - name: 判定結果
         id: result

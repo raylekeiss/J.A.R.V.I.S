@@ -78,9 +78,9 @@ def promote(root, temp, files):
         raise
 
 
-def run(root, steps=1500, mode='incremental', batch=24, targets=None, lr=None):
+def run(root, steps=3000, mode='incremental', batch=24, targets=None, lr=None):
     root = Path(root)
-    lr = lr if lr is not None else (3e-4 if mode == 'incremental' else 3e-3)
+    lr = lr if lr is not None else (1e-4 if mode == 'incremental' else 3e-3)
     if not 1 <= steps <= 16000 or not 1 <= batch <= 24 or not 1e-6 <= lr <= 3e-3:
         raise ValueError('invalid training steps, batch or learning rate')
     report_dir = root / 'reports'
@@ -199,7 +199,7 @@ def run(root, steps=1500, mode='incremental', batch=24, targets=None, lr=None):
 if __name__ == '__main__':
     p = argparse.ArgumentParser()
     p.add_argument('--root', type=Path, default=ROOT)
-    p.add_argument('--steps', type=int, default=1500)
+    p.add_argument('--steps', type=int, default=3000)
     p.add_argument('--mode', choices=['incremental', 'retrain'], default='incremental')
     p.add_argument('--batch', type=int, default=24)
     p.add_argument('--lr', type=float)
