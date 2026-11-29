@@ -1,0 +1,286 @@
+{
+  "date": "2026-11-30",
+  "topics": [
+    "幸福論",
+    "キケロの国家論",
+    "エウセビオスの年代記",
+    "教会史",
+    "エッダ",
+    "ガルガンチュア物語",
+    "ヴェニスの商人",
+    "ロミオとジュリエット",
+    "マクベス",
+    "オセロ",
+    "神仙女王",
+    "ヴィーナスとアドニス",
+    "エウロペの略奪",
+    "聖三位一体",
+    "琵琶記",
+    "郷紳",
+    "鄧茂七の乱",
+    "キリスト昇架",
+    "ブランコ",
+    "第三身分とは何か",
+    "謝肉祭",
+    "睡蓮",
+    "スペイン立憲革命",
+    "ヴァンデーの農民反乱",
+    "連邦派",
+    "1849年のローマ共和国",
+    "アメとムチの政策",
+    "ギリシア独立戦争",
+    "イタリア統一戦争"
+  ],
+  "new_topic_count": 29,
+  "new_pairs": 290,
+  "derived_rehearsal_pairs": 174,
+  "total_training_rows": 16738,
+  "accepted": true,
+  "candidate_recipes_tried": 2,
+  "attempt1": {
+    "steps": 1500,
+    "learning_rate": 0.0003,
+    "accepted": false,
+    "reasons": [
+      "previous correct answer lost: 訓詁学とは",
+      "history_retention: exact regressed"
+    ],
+    "before": {
+      "daily_retention": {
+        "count": 12,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "dates_retention": {
+        "count": 8,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "history_retention": {
+        "count": 20,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "new_training_probe": {
+        "count": 20,
+        "exact": 0.0,
+        "digits_correct": 0.75,
+        "format_ok": 0.75,
+        "similarity": 0.1995053506382389
+      },
+      "previous_batch_retention_20261123": {
+        "count": 29,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "recent_history_retention": {
+        "count": 29,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "unseen_wording": {
+        "count": 41,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      }
+    },
+    "after": {
+      "daily_retention": {
+        "count": 12,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "dates_retention": {
+        "count": 8,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "history_retention": {
+        "count": 20,
+        "exact": 0.95,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 0.9877777777777779
+      },
+      "new_training_probe": {
+        "count": 20,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "previous_batch_retention_20261123": {
+        "count": 29,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "recent_history_retention": {
+        "count": 29,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "unseen_wording": {
+        "count": 41,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      }
+    }
+  },
+  "attempt2": {
+    "steps": 3000,
+    "learning_rate": 0.0001,
+    "before": {
+      "daily_retention": {
+        "count": 12,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "dates_retention": {
+        "count": 8,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "history_retention": {
+        "count": 20,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "new_training_probe": {
+        "count": 20,
+        "exact": 0.0,
+        "digits_correct": 0.75,
+        "format_ok": 0.75,
+        "similarity": 0.1995053506382389
+      },
+      "previous_batch_retention_20261123": {
+        "count": 29,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "recent_history_retention": {
+        "count": 29,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "unseen_wording": {
+        "count": 41,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      }
+    },
+    "after": {
+      "daily_retention": {
+        "count": 12,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "dates_retention": {
+        "count": 8,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "history_retention": {
+        "count": 20,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "new_training_probe": {
+        "count": 20,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "previous_batch_retention_20261123": {
+        "count": 29,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "recent_history_retention": {
+        "count": 29,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "unseen_wording": {
+        "count": 41,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      }
+    }
+  },
+  "same_baseline_for_both_attempts": true,
+  "same_evaluation_for_both_attempts": true,
+  "baseline_sha256": "35e7bfa605f2f6d7953fea6fb4aad55be84b855c0d01b163f4c5efae771edbde",
+  "candidate_sha256": "6d0b1dc68de8dcb41121667c119371f3b92383f0b03ad7595909b4828f48eff6",
+  "evaluation_sha256": "99b6ccaf1fbec60b611957b5f98a7caabea2853586e1bf0425c95a8b6d761e19",
+  "all_new_training_examples_before": {
+    "all_290_training_examples": {
+      "count": 290,
+      "exact": 0.0,
+      "digits_correct": 0.7241379310344828,
+      "format_ok": 0.7793103448275862,
+      "similarity": 0.20196609778088292
+    }
+  },
+  "all_new_training_examples_after": {
+    "all_290_training_examples": {
+      "count": 290,
+      "exact": 1.0,
+      "digits_correct": 1.0,
+      "format_ok": 1.0,
+      "similarity": 1.0
+    }
+  },
+  "workflow_url": "https://github.com/raylekeiss/J.A.R.V.I.S/actions/runs/46325148132",
+  "published_commit": "e9b7150a69b426c3a5bac057cccbd4e10689c078",
+  "published_model_version": "20261129235548",
+  "public_binary_verified": true,
+  "public_model_binary_sha256": "8793ca52261f009b3ecfcf6923db2080af02f3d35e76a3cdc4fb64d94ff1a471",
+  "limitations": "Training-example matches measure recall, not unknown-knowledge accuracy. Qwen trial weights were not trained."
+}
