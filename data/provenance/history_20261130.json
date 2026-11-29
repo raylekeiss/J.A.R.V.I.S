@@ -1,0 +1,219 @@
+{
+  "source_name": "質問返答生成用テキストデータ.txt",
+  "source_sha256": "502f0699124f40e7c5e73275dd017968d4299fae7469bc410d28f660edef8fd3",
+  "facts": [
+    {
+      "topic": "幸福論",
+      "answer": "ネロ帝の家庭教師セネカの著作です。",
+      "source_excerpt": "セネカ『幸福論』…ネロ帝の家庭教師。ネロに疎まれ、自殺を命じられた。",
+      "source_line": 2212,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "キケロの国家論",
+      "answer": "近代欧米の政治演説に大きな影響を与えた著作です。",
+      "source_excerpt": "キケロ『国家論』\n近代欧米の政治演説に大きな影響",
+      "source_line": 2214,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "エウセビオスの年代記",
+      "answer": "教父エウセビオスの著作です。",
+      "source_excerpt": "★神学の萌芽～教父哲学～★\n・「ヒエロニムス」\n聖書をローマ人が読みやすいようにラテン語へと翻訳します。\n・「エウセビオス」：『年代記』『教会史』",
+      "source_line": 2218,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "教会史",
+      "answer": "教父エウセビオスの著作です。",
+      "source_excerpt": "★神学の萌芽～教父哲学～★\n・「ヒエロニムス」\n聖書をローマ人が読みやすいようにラテン語へと翻訳します。\n・「エウセビオス」：『年代記』『教会史』",
+      "source_line": 2218,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "エッダ",
+      "answer": "ノルマン人の神話や伝説を詩でまとめたものです。",
+      "source_excerpt": "⑤その他の地域への侵入\nノルマン人の中には「北アメリカ」「グリーンランド」「アイスランド」に移動したものもいました。北米大陸をこの段階で知っていた人たちもいたんですね。実は。\nちなみに彼らの神話、伝説などが散文の『サッガ』や詩の『エッダ』にまとめられています。",
+      "source_line": 2463,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "ガルガンチュア物語",
+      "answer": "フランスのラブレーが書いた作品です。",
+      "source_excerpt": "〇フランス\n⋆「ラブレー」（1494頃～1553）：『ガルガンチュア物語』",
+      "source_line": 3806,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "ヴェニスの商人",
+      "answer": "シャイロックが登場するシェイクスピアの喜劇です。",
+      "source_excerpt": "⋆「シェイクスピア」（1564～1616）：『ハムレット』・『ヴェニスの商人』\n　デンマークのハムレット王子が、父王を殺し、母と再婚して王座についた叔父に復讐する悲劇『ハムレット』や、敵対する名家の男女がすれ違いの末に非業の死を遂げる『ロミオとジュリエット』、ユダヤ人の金貸し「シャイロック」を悪役とした喜劇『ヴェニスの商人』で知られる。",
+      "source_line": 3818,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "ロミオとジュリエット",
+      "answer": "敵対する名家の男女を描いたシェイクスピアの悲劇です。",
+      "source_excerpt": "⋆「シェイクスピア」（1564～1616）：『ハムレット』・『ヴェニスの商人』\n　デンマークのハムレット王子が、父王を殺し、母と再婚して王座についた叔父に復讐する悲劇『ハムレット』や、敵対する名家の男女がすれ違いの末に非業の死を遂げる『ロミオとジュリエット』、ユダヤ人の金貸し「シャイロック」を悪役とした喜劇『ヴェニスの商人』で知られる。",
+      "source_line": 3818,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "マクベス",
+      "answer": "シェイクスピアの4大悲劇の1つです。",
+      "source_excerpt": "⋆「シェイクスピア」（1564～1616）：『ハムレット』・『ヴェニスの商人』\n　デンマークのハムレット王子が、父王を殺し、母と再婚して王座についた叔父に復讐する悲劇『ハムレット』や、敵対する名家の男女がすれ違いの末に非業の死を遂げる『ロミオとジュリエット』、ユダヤ人の金貸し「シャイロック」を悪役とした喜劇『ヴェニスの商人』で知られる。\n　▽シェイクスピア4大悲劇『ハムレット』『マクベス』『オセロ』『リア王』",
+      "source_line": 3818,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "オセロ",
+      "answer": "シェイクスピアの4大悲劇の1つです。",
+      "source_excerpt": "⋆「シェイクスピア」（1564～1616）：『ハムレット』・『ヴェニスの商人』\n　デンマークのハムレット王子が、父王を殺し、母と再婚して王座についた叔父に復讐する悲劇『ハムレット』や、敵対する名家の男女がすれ違いの末に非業の死を遂げる『ロミオとジュリエット』、ユダヤ人の金貸し「シャイロック」を悪役とした喜劇『ヴェニスの商人』で知られる。\n　▽シェイクスピア4大悲劇『ハムレット』『マクベス』『オセロ』『リア王』",
+      "source_line": 3818,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "神仙女王",
+      "answer": "エドモンドスペンサーの作品です。",
+      "source_excerpt": "⋆「エドモンド＝スペンサー」：『神仙女王』",
+      "source_line": 3821,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "ヴィーナスとアドニス",
+      "answer": "ティツィアーノの絵画作品です。",
+      "source_excerpt": "「美術」\n「ジョット」：『小鳥に説教する聖フランシスコ』\n「ティツィアーノ」：『ヴィーナスとアドニス』『エウロペの略奪』",
+      "source_line": 3831,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "エウロペの略奪",
+      "answer": "ティツィアーノの絵画作品です。",
+      "source_excerpt": "「美術」\n「ジョット」：『小鳥に説教する聖フランシスコ』\n「ティツィアーノ」：『ヴィーナスとアドニス』『エウロペの略奪』",
+      "source_line": 3831,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "聖三位一体",
+      "answer": "遠近法の確立で知られるマサッチオの絵画作品です。",
+      "source_excerpt": "「美術」\n「ジョット」：『小鳥に説教する聖フランシスコ』\n「ティツィアーノ」：『ヴィーナスとアドニス』『エウロペの略奪』\n「マザッチョ（マサッチオ）」：『聖三位一体』→透視図法（遠近法）の確立",
+      "source_line": 3831,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "琵琶記",
+      "answer": "妻の趙五娘の貞節と孝行を描いた元曲です。",
+      "source_excerpt": "◆元曲\n◎『琵琶記』\n主人公は貧しい書生の蔡伯喈という男。彼は田舎の両親と妻の趙五娘を養うため、科挙に合格して都に行き、出世する。しかし皇帝の命令で宰相の娘と結婚させられてしまう。一方で故郷に残された最初の妻の趙五娘は、飢饉に苦しみながらも琵琶を弾きながら物乞いをして義父母を懸命に世話する。最後には夫婦が再会して、趙五娘の貞節と孝行が称えられる。",
+      "source_line": 4215,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "郷紳",
+      "answer": "中国の地方で強い影響力を持った科挙合格者です。",
+      "source_excerpt": "②佃戸制\n宋代から佃戸制は続いていたため、地域によっては税負担が重くなり、「抗租」・「抗糧」・「奴変」が発生しました。※地方では「郷紳」と呼ばれる科挙合格者の影響力が強かった。",
+      "source_line": 4537,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "鄧茂七の乱",
+      "answer": "佃戸が地主に小作料の軽減を求めた抗租の代表例です。",
+      "source_excerpt": "②佃戸制\n宋代から佃戸制は続いていたため、地域によっては税負担が重くなり、「抗租」・「抗糧」・「奴変」が発生しました。※地方では「郷紳」と呼ばれる科挙合格者の影響力が強かった。\n●「抗糧」：地主が国家への税金を拒否\n●「抗租」：佃戸が地主に対して小作料の軽減を求める※「鄧茂七の乱」が有名",
+      "source_line": 4537,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "キリスト昇架",
+      "answer": "ルーベンスの絵画作品です。",
+      "source_excerpt": "美術・建築\n①「バロック様式」\n絶対王政のもとに、絢爛・豪華な芸術が生まれる\t②「ロココ様式」\n１８世紀以降に誕生。繊細・優美が特徴\n 　 \nヴェルサイユ宮殿（仏）\t 　 \nサンスーシ宮殿（プロイセン）\n   \nレンブラント『夜警』 ルーベンス『キリスト昇架』\t   ",
+      "source_line": 5324,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "ブランコ",
+      "answer": "フラゴナールの絵画作品です。",
+      "source_excerpt": "美術・建築\n①「バロック様式」\n絶対王政のもとに、絢爛・豪華な芸術が生まれる\t②「ロココ様式」\n１８世紀以降に誕生。繊細・優美が特徴\n 　 \nヴェルサイユ宮殿（仏）\t 　 \nサンスーシ宮殿（プロイセン）\n   \nレンブラント『夜警』 ルーベンス『キリスト昇架』\t   \nフラゴナール『ブランコ』　",
+      "source_line": 5324,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "第三身分とは何か",
+      "answer": "第三身分こそ国民を代表すると主張したシェイエスの著作です。",
+      "source_excerpt": "▽議会結成の背景\n「シェイエス」：『第三身分とは何か』\n第三身分こそが「すべて」で、唯一「国民」を代表しているという主張を掲載したパンプレット。",
+      "source_line": 5551,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "謝肉祭",
+      "answer": "シューマンの音楽作品です。",
+      "source_excerpt": "・シューマン（独）…『謝肉祭』",
+      "source_line": 6046,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "睡蓮",
+      "answer": "印象派のモネが描いた作品です。",
+      "source_excerpt": "印象派\n \t \t \nマネ『笛を吹く少年』\tモネ『睡蓮』\tルノワール",
+      "source_line": 6055,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "スペイン立憲革命",
+      "answer": "1820年にスペインでブルボン朝の専制に反対して起きた革命です。",
+      "source_excerpt": "スペイン\t\t「立憲革命」\n1820年、ブルボン朝の専制に反対する立憲革命が起こったが、神聖同盟の介入で鎮圧された。",
+      "source_line": 5736,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "ヴァンデーの農民反乱",
+      "answer": "徴兵をきっかけにフランスで起きた農民反乱です。",
+      "source_excerpt": "「国民公会」が開催され、「第一次共和政」が開始された。\n国民公会の政治\n①国王「ルイ１６世」と王妃「マリ＝アントワネット」らの処刑\n →イギリス・プロイセン・オーストリア・スペインらが革命拡大を防ぐべく「対仏大同盟」を結成\n②徴兵制\n →３０万人もの徴兵を行ったため、かえって「ヴァンデーの農民反乱」が発生しました",
+      "source_line": 5644,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "連邦派",
+      "answer": "独立後のアメリカで政府の権限拡大を求めた人々です。",
+      "source_excerpt": "独立後のアメリカでは、政府の権限を拡大させたい「連邦派」、州の権限を尊重させたい「反連邦派」が対立していました。",
+      "source_line": 5930,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "1849年のローマ共和国",
+      "answer": "マッツィーニが建設し、フランスに鎮圧された共和国です。",
+      "source_excerpt": "１８４９年、「青年イタリア」の「マッツィーニ」が\n「ローマ共和国」を建設したが、フランスに鎮圧された。",
+      "source_line": 5814,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "アメとムチの政策",
+      "answer": "ビスマルクが社会主義の弾圧と労働者保護を並行した政策です。",
+      "source_excerpt": "◆ビスマルクの政治（内政）◆\n①「連邦制」\nプロイセン王が皇帝を兼ねた。男性普通選挙による帝国議会は権限が小さく、宰相は、皇帝に対してのみ責任を負った。そして軍事・行政は主にユンカー出身者によって担われた。\n②「アメとムチの政策」\n社会主義運動が勢力を伸張した。ビスマルクは、社会主義者鎮圧法により社会主義運動を弾圧した。その一方、疾病保険・災害保険・養老保険など労働者を保護する国家社会政策を実施した。",
+      "source_line": 5875,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "ギリシア独立戦争",
+      "answer": "1821年にギリシアがオスマン帝国からの独立を求めた戦争です。",
+      "source_excerpt": "「ギリシア独立戦争」\nギリシアが1821年にオスマン帝国からの独立戦争を起こすと、英仏ロは利害からギリシアを支援し、1829年、ロシア・オスマン帝国間のアドリアノープル条約でギリシアの独立が承認された。1830年のロンドン会議で、そのほかの列国もギリシア独立を承認した。",
+      "source_line": 5751,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    },
+    {
+      "topic": "イタリア統一戦争",
+      "answer": "1859年にサルデーニャ王国がオーストリアと戦った戦争です。",
+      "source_excerpt": "①「サルデーニャ王国」による統一\n国王カルロ＝アルベルトは、1848年、北イタリア統一のためオーストリアと開戦したが、翌年敗北し、ポルトガルに亡命した。\n②南北からの統一\nサルデーニャ王国では、「ヴィットーリオ＝エマヌエーレ2世」の即位後、首相にカヴールを登用した。カヴールは、内政の整備をすすめ、国力を充実させ、巧みな外交を展開して統一に乗り出した。\n❶「クリミア戦争」に参戦\n自国の存在を国際的に認知させることに成功。1858年には、ナポレオン3世のフランスとの間に、プロンビエールの密約を結んだ。\n❷「イタリア統一戦争」を開始\n1859年オーストリアと開戦したが、ロンバルディアを獲得するに留まった。カヴールはいったん辞職したが、再び組閣し、1860年、フランスにサヴォイア・ニースを割譲することで、中部イタリア併合を達成した。",
+      "source_line": 5819,
+      "evidence_status": "quoted_source_requires_semantic_review"
+    }
+  ],
+  "files": [
+    "inbox/history_20261130_01_290.jsonl"
+  ],
+  "semantic_review": {
+    "review_date": "2026-11-30",
+    "method": "Each answer was checked against its exact quotation and immediate context. No external information was added.",
+    "topic_count": 29,
+    "question_variants_per_topic": 10,
+    "selection": "Titles referring to different works were disambiguated by author or year; spelling-only variants were excluded."
+  }
+}
