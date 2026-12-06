@@ -1,0 +1,14 @@
+{
+  "added_cases": 29,
+  "original_cases_preserved": 139,
+  "basis": "All canonical questions of the previously accepted 20261130 batch, measured before new training. Training-seen retention checks, not held-out generalization.",
+  "before": {
+    "previous_batch_retention_20261130": {
+      "count": 29,
+      "exact": 1.0,
+      "digits_correct": 1.0,
+      "format_ok": 1.0,
+      "similarity": 1.0
+    }
+  }
+}
