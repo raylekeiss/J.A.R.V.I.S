@@ -5,17 +5,18 @@
   "mode": "incremental",
   "steps": 3000,
   "learning_rate": 0.0001,
-  "elapsed_seconds": 524.14,
+  "elapsed_seconds": 502.38,
   "retention_distillation": true,
   "retention_weight": 3.0,
   "rehearsal_pairs": 174,
   "conversation_replay_pairs": 864,
+  "canonical_replay_pairs": 949,
   "new_pairs": 290,
-  "merged_pairs": 16738,
-  "baseline_sha256": "35e7bfa605f2f6d7953fea6fb4aad55be84b855c0d01b163f4c5efae771edbde",
-  "evaluation_sha256": "99b6ccaf1fbec60b611957b5f98a7caabea2853586e1bf0425c95a8b6d761e19",
+  "merged_pairs": 17202,
+  "baseline_sha256": "6d0b1dc68de8dcb41121667c119371f3b92383f0b03ad7595909b4828f48eff6",
+  "evaluation_sha256": "79be72571f5973d974523205c8c08244d715dc32a23e6a52420f4b7bbd60e5f5",
   "inputs": {
-    "inbox/history_20261130_01_290.jsonl": "94e54f8f82fdb6846a1f2bebbabfff93e5f5097061bee74c5d04475855f1124e"
+    "inbox/history_20261207_01_290.jsonl": "668535244062a3eca3b327a1c4ed6e9b0781e2ab39b88615a7ad4bc409e4dbf3"
   },
   "before": {
     "groups": {
@@ -43,11 +44,18 @@
       "new_training_probe": {
         "count": 20,
         "exact": 0.0,
-        "digits_correct": 0.75,
+        "digits_correct": 0.95,
         "format_ok": 0.75,
-        "similarity": 0.1995053506382389
+        "similarity": 0.2093137582712735
       },
       "previous_batch_retention_20261123": {
+        "count": 29,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "previous_batch_retention_20261130": {
         "count": 29,
         "exact": 1.0,
         "digits_correct": 1.0,
@@ -1461,178 +1469,348 @@
         "similarity": 1.0
       },
       {
-        "user": "1849年のローマ共和国とは",
-        "assistant": "マッツィーニが建設し、フランスに鎮圧された共和国です。",
-        "group": "new_training_probe",
-        "actual": "1年にフランスの議会が始まったとした戦争です。",
-        "exact": false,
-        "digits_correct": false,
-        "format_ok": true,
-        "similarity": 0.32
-      },
-      {
-        "user": "アメとムチの政策とは",
-        "assistant": "ビスマルクが社会主義の弾圧と労働者保護を並行した政策です。",
-        "group": "new_training_probe",
-        "actual": "ギリシアのランセンカの海文ランスの文学者です。",
-        "exact": false,
+        "user": "幸福論とは",
+        "assistant": "ネロ帝の家庭教師セネカの著作です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "ネロ帝の家庭教師セネカの著作です。",
+        "exact": true,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.19230769230769232
-      },
-      {
-        "user": "イタリア統一戦争とは",
-        "assistant": "1859年にサルデーニャ王国がオーストリアと戦った戦争です。",
-        "group": "new_training_probe",
-        "actual": "181年に成立したドイツ統一の終わり方へ東り方へ移した。",
-        "exact": false,
-        "digits_correct": false,
-        "format_ok": false,
-        "similarity": 0.20689655172413793
-      },
-      {
-        "user": "エウセビオスの年代記とは",
-        "assistant": "教父エウセビオスの著作です。",
-        "group": "new_training_probe",
-        "actual": "古代表落や都市遺跡です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.23076923076923078
-      },
-      {
-        "user": "ガルガンチュア物語とは",
-        "assistant": "フランスのラブレーが書いた作品です。",
-        "group": "new_training_probe",
-        "actual": "アリデス仰院を中心に進めた王国です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.2777777777777778
+        "similarity": 1.0
       },
       {
         "user": "キケロの国家論とは",
         "assistant": "近代欧米の政治演説に大きな影響を与えた著作です。",
-        "group": "new_training_probe",
-        "actual": "万物の根源を水の思想家です。",
-        "exact": false,
+        "group": "previous_batch_retention_20261130",
+        "actual": "近代欧米の政治演説に大きな影響を与えた著作です。",
+        "exact": true,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.2631578947368421
+        "similarity": 1.0
       },
       {
-        "user": "キリスト昇架とは",
-        "assistant": "ルーベンスの絵画作品です。",
-        "group": "new_training_probe",
-        "actual": "",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": false,
-        "similarity": 0.0
-      },
-      {
-        "user": "スペイン立憲革命とは",
-        "assistant": "1820年にスペインでブルボン朝の専制に反対して起きた革命です。",
-        "group": "new_training_probe",
-        "actual": "フランスの院体制の地税制限な農税で税に継めた地税制限な農銀です。",
-        "exact": false,
-        "digits_correct": false,
-        "format_ok": true,
-        "similarity": 0.25
-      },
-      {
-        "user": "ブランコとは",
-        "assistant": "フラゴナールの絵画作品です。",
-        "group": "new_training_probe",
-        "actual": "インドゥームの影響を受け大丈夫に献上いたフランスの都市です。",
-        "exact": false,
+        "user": "エウセビオスの年代記とは",
+        "assistant": "教父エウセビオスの著作です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "教父エウセビオスの著作です。",
+        "exact": true,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.2727272727272727
+        "similarity": 1.0
       },
       {
-        "user": "マクベスとは",
-        "assistant": "シェイクスピアの4大悲劇の1つです。",
-        "group": "new_training_probe",
-        "actual": "イスラーム都市の代表帝を建てた都市です。",
-        "exact": false,
-        "digits_correct": false,
-        "format_ok": true,
-        "similarity": 0.3157894736842105
-      },
-      {
-        "user": "ヴァンデーの農民反乱とは",
-        "assistant": "徴兵をきっかけにフランスで起きた農民反乱です。",
-        "group": "new_training_probe",
-        "actual": "ヒしエ期の王朝で知られるイベヒン碑殿へは何開いた出来事です。",
-        "exact": false,
+        "user": "教会史とは",
+        "assistant": "教父エウセビオスの著作です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "教父エウセビオスの著作です。",
+        "exact": true,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.18867924528301888
+        "similarity": 1.0
       },
       {
-        "user": "ヴィーナスとアドニスとは",
-        "assistant": "ティツィアーノの絵画作品です。",
-        "group": "new_training_probe",
-        "actual": "1世が開いた落ナポタン人物です。",
-        "exact": false,
-        "digits_correct": false,
+        "user": "エッダとは",
+        "assistant": "ノルマン人の神話や伝説を詩でまとめたものです。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "ノルマン人の神話や伝説を詩でまとめたものです。",
+        "exact": true,
+        "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.1935483870967742
+        "similarity": 1.0
+      },
+      {
+        "user": "ガルガンチュア物語とは",
+        "assistant": "フランスのラブレーが書いた作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "フランスのラブレーが書いた作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
       },
       {
         "user": "ヴェニスの商人とは",
         "assistant": "シャイロックが登場するシェイクスピアの喜劇です。",
-        "group": "new_training_probe",
-        "actual": "アッシーニが開いた地中国の都市です。",
-        "exact": false,
+        "group": "previous_batch_retention_20261130",
+        "actual": "シャイロックが登場するシェイクスピアの喜劇です。",
+        "exact": true,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.23809523809523808
+        "similarity": 1.0
       },
       {
-        "user": "琵琶記とは",
-        "assistant": "妻の趙五娘の貞節と孝行を描いた元曲です。",
-        "group": "new_training_probe",
-        "actual": "",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": false,
-        "similarity": 0.0
-      },
-      {
-        "user": "睡蓮とは",
-        "assistant": "印象派のモネが描いた作品です。",
-        "group": "new_training_probe",
-        "actual": "春秋の形文学者の自期に使われた銅銭です。",
-        "exact": false,
+        "user": "ロミオとジュリエットとは",
+        "assistant": "敵対する名家の男女を描いたシェイクスピアの悲劇です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "敵対する名家の男女を描いたシェイクスピアの悲劇です。",
+        "exact": true,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.2857142857142857
+        "similarity": 1.0
+      },
+      {
+        "user": "マクベスとは",
+        "assistant": "シェイクスピアの4大悲劇の1つです。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "シェイクスピアの4大悲劇の1つです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "オセロとは",
+        "assistant": "シェイクスピアの4大悲劇の1つです。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "シェイクスピアの4大悲劇の1つです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
       },
       {
         "user": "神仙女王とは",
         "assistant": "エドモンドスペンサーの作品です。",
-        "group": "new_training_probe",
-        "actual": "モーセが発明しい朝を日する絵画です。",
-        "exact": false,
+        "group": "previous_batch_retention_20261130",
+        "actual": "エドモンドスペンサーの作品です。",
+        "exact": true,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.29411764705882354
+        "similarity": 1.0
+      },
+      {
+        "user": "ヴィーナスとアドニスとは",
+        "assistant": "ティツィアーノの絵画作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "ティツィアーノの絵画作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "エウロペの略奪とは",
+        "assistant": "ティツィアーノの絵画作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "ティツィアーノの絵画作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
       },
       {
         "user": "聖三位一体とは",
         "assistant": "遠近法の確立で知られるマサッチオの絵画作品です。",
-        "group": "new_training_probe",
-        "actual": "清の代堂などを代表する石器です。",
-        "exact": false,
+        "group": "previous_batch_retention_20261130",
+        "actual": "遠近法の確立で知られるマサッチオの絵画作品です。",
+        "exact": true,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.25
+        "similarity": 1.0
+      },
+      {
+        "user": "琵琶記とは",
+        "assistant": "妻の趙五娘の貞節と孝行を描いた元曲です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "妻の趙五娘の貞節と孝行を描いた元曲です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "郷紳とは",
+        "assistant": "中国の地方で強い影響力を持った科挙合格者です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "中国の地方で強い影響力を持った科挙合格者です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "鄧茂七の乱とは",
+        "assistant": "佃戸が地主に小作料の軽減を求めた抗租の代表例です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "佃戸が地主に小作料の軽減を求めた抗租の代表例です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "キリスト昇架とは",
+        "assistant": "ルーベンスの絵画作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "ルーベンスの絵画作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ブランコとは",
+        "assistant": "フラゴナールの絵画作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "フラゴナールの絵画作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "第三身分とは何かとは",
+        "assistant": "第三身分こそ国民を代表すると主張したシェイエスの著作です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "第三身分こそ国民を代表すると主張したシェイエスの著作です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
       },
       {
         "user": "謝肉祭とは",
         "assistant": "シューマンの音楽作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "シューマンの音楽作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "睡蓮とは",
+        "assistant": "印象派のモネが描いた作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "印象派のモネが描いた作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "スペイン立憲革命とは",
+        "assistant": "1820年にスペインでブルボン朝の専制に反対して起きた革命です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "1820年にスペインでブルボン朝の専制に反対して起きた革命です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ヴァンデーの農民反乱とは",
+        "assistant": "徴兵をきっかけにフランスで起きた農民反乱です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "徴兵をきっかけにフランスで起きた農民反乱です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "連邦派とは",
+        "assistant": "独立後のアメリカで政府の権限拡大を求めた人々です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "独立後のアメリカで政府の権限拡大を求めた人々です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "1849年のローマ共和国とは",
+        "assistant": "マッツィーニが建設し、フランスに鎮圧された共和国です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "マッツィーニが建設し、フランスに鎮圧された共和国です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "アメとムチの政策とは",
+        "assistant": "ビスマルクが社会主義の弾圧と労働者保護を並行した政策です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "ビスマルクが社会主義の弾圧と労働者保護を並行した政策です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ギリシア独立戦争とは",
+        "assistant": "1821年にギリシアがオスマン帝国からの独立を求めた戦争です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "1821年にギリシアがオスマン帝国からの独立を求めた戦争です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "イタリア統一戦争とは",
+        "assistant": "1859年にサルデーニャ王国がオーストリアと戦った戦争です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "1859年にサルデーニャ王国がオーストリアと戦った戦争です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "アテナイ人の国制とは",
+        "assistant": "アリストテレスの著作です。",
+        "group": "new_training_probe",
+        "actual": "プラトが最盛期の王としたち山倒名です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.3125
+      },
+      {
+        "user": "アリストテレスの政治学とは",
+        "assistant": "アリストテレスが著した書物です。",
+        "group": "new_training_probe",
+        "actual": "コッシマドニがギリシアを拠点に成立した王です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.3076923076923077
+      },
+      {
+        "user": "エピクロス派とは",
+        "assistant": "必要な快楽を求め、不必要な快楽を避ける学派です。",
+        "group": "new_training_probe",
+        "actual": "化石住民衆の批判民族となどうともの代表れた社会です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.16
+      },
+      {
+        "user": "ドラクマ銀貨とは",
+        "assistant": "アレクサンドロス大王が共通貨幣として流通させた銀貨です。",
+        "group": "new_training_probe",
+        "actual": "小された明の自治です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.2564102564102564
+      },
+      {
+        "user": "ヘルメス像とは",
+        "assistant": "プラクシテレスによる古代ギリシアの彫刻です。",
+        "group": "new_training_probe",
+        "actual": "古代エジプトで発見された太陽を目指す言です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.22727272727272727
+      },
+      {
+        "user": "三段櫂船とは",
+        "assistant": "サラミスの海戦で無産市民が漕ぎ手となった船です。",
         "group": "new_training_probe",
         "actual": "",
         "exact": false,
@@ -1641,18 +1819,138 @@
         "similarity": 0.0
       },
       {
-        "user": "連邦派とは",
-        "assistant": "独立後のアメリカで政府の権限拡大を求めた人々です。",
+        "user": "三省とは",
+        "assistant": "唐の中央行政を担う中書省と門下省と尚書省です。",
         "group": "new_training_probe",
-        "actual": "合衆国で各州の自治を認めつつ外交などを連邦政府が担う仕組みです。",
+        "actual": "唐のうち六部のうち戸を実倭指させた実倭寇です。",
         "exact": false,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.21052631578947367
+        "similarity": 0.2608695652173913
       },
       {
-        "user": "鄧茂七の乱とは",
-        "assistant": "佃戸が地主に小作料の軽減を求めた抗租の代表例です。",
+        "user": "円銭とは",
+        "assistant": "戦国時代の中国で使われた貨幣の1つです。",
+        "group": "new_training_probe",
+        "actual": "春秋の畔の位を代に使われた木碑のにもにもしれるよう考え方です。",
+        "exact": false,
+        "digits_correct": false,
+        "format_ok": true,
+        "similarity": 0.35294117647058826
+      },
+      {
+        "user": "北周とは",
+        "assistant": "外戚の楊堅に禅譲し、隋に代わった王朝です。",
+        "group": "new_training_probe",
+        "actual": "洛邑に都を移した後の周です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.34285714285714286
+      },
+      {
+        "user": "史記とは",
+        "assistant": "司馬遷が記した紀伝体の歴史書です。",
+        "group": "new_training_probe",
+        "actual": "中国の趙信仰された軍隊です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.25806451612903225
+      },
+      {
+        "user": "唯物論とは",
+        "assistant": "世界を物質とその反応から成るものと考える立場です。",
+        "group": "new_training_probe",
+        "actual": "身分だって落ちもいた顕です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.20512820512820512
+      },
+      {
+        "user": "封王の制とは",
+        "assistant": "晋の武帝が一族を王に任じ、軍事権を与えた制度です。",
+        "group": "new_training_probe",
+        "actual": "明で皇帝戸籍をもとに徴税をて籍する制度です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.3829787234042553
+      },
+      {
+        "user": "州県制とは",
+        "assistant": "唐の地方行政を府や道や州や県に区分する制度です。",
+        "group": "new_training_probe",
+        "actual": "軍機処を設置した清の皇帝です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.20512820512820512
+      },
+      {
+        "user": "春暁とは",
+        "assistant": "春眠暁を覚えずで知られる孟浩然の詩です。",
+        "group": "new_training_probe",
+        "actual": "文人の文字作品で知られる文字です。宋の文字やつなの保護です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": false,
+        "similarity": 0.32
+      },
+      {
+        "user": "春望とは",
+        "assistant": "安史の乱以降に杜甫が詠んだ詩です。",
+        "group": "new_training_probe",
+        "actual": "ヒッタイトにえたむ世界の救名命での一定を集めるとさせじるというれたです。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.1509433962264151
+      },
+      {
+        "user": "瀕死のガリア人とは",
+        "assistant": "曲線美を特徴とするヘレニズム時代の彫刻です。",
+        "group": "new_training_probe",
+        "actual": "",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": false,
+        "similarity": 0.0
+      },
+      {
+        "user": "灰陶とは",
+        "assistant": "厚手でもろい粗製の土器です。",
+        "group": "new_training_probe",
+        "actual": "",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": false,
+        "similarity": 0.0
+      },
+      {
+        "user": "白陶とは",
+        "assistant": "殷の遺跡から青銅器とともに見つかった陶器です。",
+        "group": "new_training_probe",
+        "actual": "思明の道の一つで知られる菩人の思想家です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.22727272727272727
+      },
+      {
+        "user": "秦の孝公とは",
+        "assistant": "商鞅を登用し、変法を進めた秦の君主です。",
+        "group": "new_training_probe",
+        "actual": "春秋の五覇の一人とされる中国です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.21621621621621623
+      },
+      {
+        "user": "長恨歌とは",
+        "assistant": "玄宗と楊貴妃の関係を描いた白居易の詩です。",
         "group": "new_training_probe",
         "actual": "",
         "exact": false,
@@ -1699,6 +1997,13 @@
         "format_ok": 1.0,
         "similarity": 1.0
       },
+      "previous_batch_retention_20261130": {
+        "count": 29,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
       "recent_history_retention": {
         "count": 29,
         "exact": 1.0,
@@ -3106,9 +3411,259 @@
         "similarity": 1.0
       },
       {
+        "user": "幸福論とは",
+        "assistant": "ネロ帝の家庭教師セネカの著作です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "ネロ帝の家庭教師セネカの著作です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "キケロの国家論とは",
+        "assistant": "近代欧米の政治演説に大きな影響を与えた著作です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "近代欧米の政治演説に大きな影響を与えた著作です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "エウセビオスの年代記とは",
+        "assistant": "教父エウセビオスの著作です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "教父エウセビオスの著作です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "教会史とは",
+        "assistant": "教父エウセビオスの著作です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "教父エウセビオスの著作です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "エッダとは",
+        "assistant": "ノルマン人の神話や伝説を詩でまとめたものです。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "ノルマン人の神話や伝説を詩でまとめたものです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ガルガンチュア物語とは",
+        "assistant": "フランスのラブレーが書いた作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "フランスのラブレーが書いた作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ヴェニスの商人とは",
+        "assistant": "シャイロックが登場するシェイクスピアの喜劇です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "シャイロックが登場するシェイクスピアの喜劇です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ロミオとジュリエットとは",
+        "assistant": "敵対する名家の男女を描いたシェイクスピアの悲劇です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "敵対する名家の男女を描いたシェイクスピアの悲劇です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "マクベスとは",
+        "assistant": "シェイクスピアの4大悲劇の1つです。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "シェイクスピアの4大悲劇の1つです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "オセロとは",
+        "assistant": "シェイクスピアの4大悲劇の1つです。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "シェイクスピアの4大悲劇の1つです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "神仙女王とは",
+        "assistant": "エドモンドスペンサーの作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "エドモンドスペンサーの作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ヴィーナスとアドニスとは",
+        "assistant": "ティツィアーノの絵画作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "ティツィアーノの絵画作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "エウロペの略奪とは",
+        "assistant": "ティツィアーノの絵画作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "ティツィアーノの絵画作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "聖三位一体とは",
+        "assistant": "遠近法の確立で知られるマサッチオの絵画作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "遠近法の確立で知られるマサッチオの絵画作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "琵琶記とは",
+        "assistant": "妻の趙五娘の貞節と孝行を描いた元曲です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "妻の趙五娘の貞節と孝行を描いた元曲です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "郷紳とは",
+        "assistant": "中国の地方で強い影響力を持った科挙合格者です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "中国の地方で強い影響力を持った科挙合格者です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "鄧茂七の乱とは",
+        "assistant": "佃戸が地主に小作料の軽減を求めた抗租の代表例です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "佃戸が地主に小作料の軽減を求めた抗租の代表例です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "キリスト昇架とは",
+        "assistant": "ルーベンスの絵画作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "ルーベンスの絵画作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ブランコとは",
+        "assistant": "フラゴナールの絵画作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "フラゴナールの絵画作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "第三身分とは何かとは",
+        "assistant": "第三身分こそ国民を代表すると主張したシェイエスの著作です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "第三身分こそ国民を代表すると主張したシェイエスの著作です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "謝肉祭とは",
+        "assistant": "シューマンの音楽作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "シューマンの音楽作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "睡蓮とは",
+        "assistant": "印象派のモネが描いた作品です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "印象派のモネが描いた作品です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "スペイン立憲革命とは",
+        "assistant": "1820年にスペインでブルボン朝の専制に反対して起きた革命です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "1820年にスペインでブルボン朝の専制に反対して起きた革命です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ヴァンデーの農民反乱とは",
+        "assistant": "徴兵をきっかけにフランスで起きた農民反乱です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "徴兵をきっかけにフランスで起きた農民反乱です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "連邦派とは",
+        "assistant": "独立後のアメリカで政府の権限拡大を求めた人々です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "独立後のアメリカで政府の権限拡大を求めた人々です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
         "user": "1849年のローマ共和国とは",
         "assistant": "マッツィーニが建設し、フランスに鎮圧された共和国です。",
-        "group": "new_training_probe",
+        "group": "previous_batch_retention_20261130",
         "actual": "マッツィーニが建設し、フランスに鎮圧された共和国です。",
         "exact": true,
         "digits_correct": true,
@@ -3118,8 +3673,18 @@
       {
         "user": "アメとムチの政策とは",
         "assistant": "ビスマルクが社会主義の弾圧と労働者保護を並行した政策です。",
-        "group": "new_training_probe",
+        "group": "previous_batch_retention_20261130",
         "actual": "ビスマルクが社会主義の弾圧と労働者保護を並行した政策です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ギリシア独立戦争とは",
+        "assistant": "1821年にギリシアがオスマン帝国からの独立を求めた戦争です。",
+        "group": "previous_batch_retention_20261130",
+        "actual": "1821年にギリシアがオスマン帝国からの独立を求めた戦争です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
@@ -3128,7 +3693,7 @@
       {
         "user": "イタリア統一戦争とは",
         "assistant": "1859年にサルデーニャ王国がオーストリアと戦った戦争です。",
-        "group": "new_training_probe",
+        "group": "previous_batch_retention_20261130",
         "actual": "1859年にサルデーニャ王国がオーストリアと戦った戦争です。",
         "exact": true,
         "digits_correct": true,
@@ -3136,170 +3701,200 @@
         "similarity": 1.0
       },
       {
-        "user": "エウセビオスの年代記とは",
-        "assistant": "教父エウセビオスの著作です。",
+        "user": "アテナイ人の国制とは",
+        "assistant": "アリストテレスの著作です。",
         "group": "new_training_probe",
-        "actual": "教父エウセビオスの著作です。",
+        "actual": "アリストテレスの著作です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "ガルガンチュア物語とは",
-        "assistant": "フランスのラブレーが書いた作品です。",
+        "user": "アリストテレスの政治学とは",
+        "assistant": "アリストテレスが著した書物です。",
         "group": "new_training_probe",
-        "actual": "フランスのラブレーが書いた作品です。",
+        "actual": "アリストテレスが著した書物です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "キケロの国家論とは",
-        "assistant": "近代欧米の政治演説に大きな影響を与えた著作です。",
+        "user": "エピクロス派とは",
+        "assistant": "必要な快楽を求め、不必要な快楽を避ける学派です。",
         "group": "new_training_probe",
-        "actual": "近代欧米の政治演説に大きな影響を与えた著作です。",
+        "actual": "必要な快楽を求め、不必要な快楽を避ける学派です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "キリスト昇架とは",
-        "assistant": "ルーベンスの絵画作品です。",
+        "user": "ドラクマ銀貨とは",
+        "assistant": "アレクサンドロス大王が共通貨幣として流通させた銀貨です。",
         "group": "new_training_probe",
-        "actual": "ルーベンスの絵画作品です。",
+        "actual": "アレクサンドロス大王が共通貨幣として流通させた銀貨です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "スペイン立憲革命とは",
-        "assistant": "1820年にスペインでブルボン朝の専制に反対して起きた革命です。",
+        "user": "ヘルメス像とは",
+        "assistant": "プラクシテレスによる古代ギリシアの彫刻です。",
         "group": "new_training_probe",
-        "actual": "1820年にスペインでブルボン朝の専制に反対して起きた革命です。",
+        "actual": "プラクシテレスによる古代ギリシアの彫刻です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "ブランコとは",
-        "assistant": "フラゴナールの絵画作品です。",
+        "user": "三段櫂船とは",
+        "assistant": "サラミスの海戦で無産市民が漕ぎ手となった船です。",
         "group": "new_training_probe",
-        "actual": "フラゴナールの絵画作品です。",
+        "actual": "サラミスの海戦で無産市民が漕ぎ手となった船です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "マクベスとは",
-        "assistant": "シェイクスピアの4大悲劇の1つです。",
+        "user": "三省とは",
+        "assistant": "唐の中央行政を担う中書省と門下省と尚書省です。",
         "group": "new_training_probe",
-        "actual": "シェイクスピアの4大悲劇の1つです。",
+        "actual": "唐の中央行政を担う中書省と門下省と尚書省です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "ヴァンデーの農民反乱とは",
-        "assistant": "徴兵をきっかけにフランスで起きた農民反乱です。",
+        "user": "円銭とは",
+        "assistant": "戦国時代の中国で使われた貨幣の1つです。",
         "group": "new_training_probe",
-        "actual": "徴兵をきっかけにフランスで起きた農民反乱です。",
+        "actual": "戦国時代の中国で使われた貨幣の1つです。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "ヴィーナスとアドニスとは",
-        "assistant": "ティツィアーノの絵画作品です。",
+        "user": "北周とは",
+        "assistant": "外戚の楊堅に禅譲し、隋に代わった王朝です。",
         "group": "new_training_probe",
-        "actual": "ティツィアーノの絵画作品です。",
+        "actual": "外戚の楊堅に禅譲し、隋に代わった王朝です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "ヴェニスの商人とは",
-        "assistant": "シャイロックが登場するシェイクスピアの喜劇です。",
+        "user": "史記とは",
+        "assistant": "司馬遷が記した紀伝体の歴史書です。",
         "group": "new_training_probe",
-        "actual": "シャイロックが登場するシェイクスピアの喜劇です。",
+        "actual": "司馬遷が記した紀伝体の歴史書です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "琵琶記とは",
-        "assistant": "妻の趙五娘の貞節と孝行を描いた元曲です。",
+        "user": "唯物論とは",
+        "assistant": "世界を物質とその反応から成るものと考える立場です。",
         "group": "new_training_probe",
-        "actual": "妻の趙五娘の貞節と孝行を描いた元曲です。",
+        "actual": "世界を物質とその反応から成るものと考える立場です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "睡蓮とは",
-        "assistant": "印象派のモネが描いた作品です。",
+        "user": "封王の制とは",
+        "assistant": "晋の武帝が一族を王に任じ、軍事権を与えた制度です。",
         "group": "new_training_probe",
-        "actual": "印象派のモネが描いた作品です。",
+        "actual": "晋の武帝が一族を王に任じ、軍事権を与えた制度です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "神仙女王とは",
-        "assistant": "エドモンドスペンサーの作品です。",
+        "user": "州県制とは",
+        "assistant": "唐の地方行政を府や道や州や県に区分する制度です。",
         "group": "new_training_probe",
-        "actual": "エドモンドスペンサーの作品です。",
+        "actual": "唐の地方行政を府や道や州や県に区分する制度です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "聖三位一体とは",
-        "assistant": "遠近法の確立で知られるマサッチオの絵画作品です。",
+        "user": "春暁とは",
+        "assistant": "春眠暁を覚えずで知られる孟浩然の詩です。",
         "group": "new_training_probe",
-        "actual": "遠近法の確立で知られるマサッチオの絵画作品です。",
+        "actual": "春眠暁を覚えずで知られる孟浩然の詩です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "謝肉祭とは",
-        "assistant": "シューマンの音楽作品です。",
+        "user": "春望とは",
+        "assistant": "安史の乱以降に杜甫が詠んだ詩です。",
         "group": "new_training_probe",
-        "actual": "シューマンの音楽作品です。",
+        "actual": "安史の乱以降に杜甫が詠んだ詩です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "連邦派とは",
-        "assistant": "独立後のアメリカで政府の権限拡大を求めた人々です。",
+        "user": "瀕死のガリア人とは",
+        "assistant": "曲線美を特徴とするヘレニズム時代の彫刻です。",
         "group": "new_training_probe",
-        "actual": "独立後のアメリカで政府の権限拡大を求めた人々です。",
+        "actual": "曲線美を特徴とするヘレニズム時代の彫刻です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 1.0
       },
       {
-        "user": "鄧茂七の乱とは",
-        "assistant": "佃戸が地主に小作料の軽減を求めた抗租の代表例です。",
+        "user": "灰陶とは",
+        "assistant": "厚手でもろい粗製の土器です。",
         "group": "new_training_probe",
-        "actual": "佃戸が地主に小作料の軽減を求めた抗租の代表例です。",
+        "actual": "厚手でもろい粗製の土器です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "白陶とは",
+        "assistant": "殷の遺跡から青銅器とともに見つかった陶器です。",
+        "group": "new_training_probe",
+        "actual": "殷の遺跡から青銅器とともに見つかった陶器です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "秦の孝公とは",
+        "assistant": "商鞅を登用し、変法を進めた秦の君主です。",
+        "group": "new_training_probe",
+        "actual": "商鞅を登用し、変法を進めた秦の君主です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "長恨歌とは",
+        "assistant": "玄宗と楊貴妃の関係を描いた白居易の詩です。",
+        "group": "new_training_probe",
+        "actual": "玄宗と楊貴妃の関係を描いた白居易の詩です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
@@ -3307,5 +3902,5 @@
       }
     ]
   },
-  "candidate_sha256": "6d0b1dc68de8dcb41121667c119371f3b92383f0b03ad7595909b4828f48eff6"
+  "candidate_sha256": "72b2af71d9ea70465b26cf8075fc5d299238f8b1d0d19dcbf69c55556cc26b7f"
 }
