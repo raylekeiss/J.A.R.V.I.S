@@ -49,6 +49,13 @@ def conversation_rehearsal(root, base):
     return [r for r in base if normalized(r['user']) in questions]
 
 
+def canonical_rehearsal(base, incoming=()):
+    """Reinforce existing canonical training prompts without selecting by tests."""
+    updated = {normalized(row['user']) for row in incoming}
+    return [row for row in base if row['user'].endswith('とは')
+            and normalized(row['user']) not in updated]
+
+
 def promote(root, temp, files):
     names = ['model.npz', 'dialogues.jsonl', 'docs/model.json', 'docs/model.bin']
     if (temp / 'data/applied_corrections.json').exists():
@@ -129,6 +136,7 @@ def run(root, steps=3000, mode='incremental', batch=24, targets=None, lr=None):
     combined = merge(base, new)
     rehearsal = wording_rehearsal(base, cases, new)
     conversations = conversation_rehearsal(root, combined)
+    canonical = canonical_rehearsal(combined, new)
     training_rows = merge(combined, rehearsal)
     validate(training_rows, heldout=heldout, strict=False)
     validate(combined, heldout=heldout, strict=False)
@@ -154,9 +162,9 @@ def run(root, steps=3000, mode='incremental', batch=24, targets=None, lr=None):
     candidate.extend_vocab(f'U:{r["user"]}\nA:{r["assistant"]}\n' for r in training_rows)
     teacher = copy.deepcopy(candidate) if mode == 'incremental' else None
     pairs = [(r['user'], r['assistant']) for r in combined]
-    replay = pairs + [(r['user'], r['assistant']) for r in new] * 3 + [(r['user'], r['assistant']) for r in rehearsal] + [(r['user'], r['assistant']) for r in conversations] * 2
+    replay = pairs + [(r['user'], r['assistant']) for r in new] * 3 + [(r['user'], r['assistant']) for r in rehearsal] + [(r['user'], r['assistant']) for r in conversations] * 2 + [(r['user'], r['assistant']) for r in canonical] * 3
     candidate.train(replay, steps=steps, batch=batch, lr=lr, teacher=teacher,
-                    new_users={r['user'] for r in new + rehearsal + conversations})
+                    new_users={r['user'] for r in new + rehearsal + conversations + canonical})
     if not all(np.isfinite(p).all() for p in candidate.p.values()):
         raise ValueError('Non-finite candidate weights; published model remains untouched')
     after = evaluate(candidate, eval_cases)
@@ -167,6 +175,7 @@ def run(root, steps=3000, mode='incremental', batch=24, targets=None, lr=None):
               'retention_weight': 3.0 if teacher is not None else 0.0,
               'rehearsal_pairs': len(rehearsal),
               'conversation_replay_pairs': len(conversations),
+              'canonical_replay_pairs': len(canonical),
               'new_pairs': len(new), 'merged_pairs': len(training_rows),
               'baseline_sha256': digest(model_path),
               'evaluation_sha256': digest(root / 'evaluation/cases.jsonl'),
@@ -186,7 +195,7 @@ def run(root, steps=3000, mode='incremental', batch=24, targets=None, lr=None):
             promote(root, temp, files)
     write_json(report_dir / 'latest.json', report)
     write_json(report_dir / 'input_topics.json', sorted({r['user'] for r in training_rows}))
-    summary = ['# 学習・評価レポート', '', f'採用: {decision["accepted"]}', f'追加: {len(new)}組 / 学習: {steps}ステップ', f'既習事項の言い換え復習: {len(rehearsal)}組', '', '| 評価区分 | 学習前の完全一致 | 学習後の完全一致 |', '|---|---:|---:|']
+    summary = ['# 学習・評価レポート', '', f'採用: {decision["accepted"]}', f'追加: {len(new)}組 / 学習: {steps}ステップ', f'既習事項の言い換え復習: {len(rehearsal)}組', f'既存の定義質問の復習: {len(canonical)}組', '', '| 評価区分 | 学習前の完全一致 | 学習後の完全一致 |', '|---|---:|---:|']
     for g, scores in after['groups'].items():
         summary.append(f'| {g} | {before["groups"][g]["exact"]:.1%} | {scores["exact"]:.1%} |')
     summary += ['', '新規問題は学習内容の確認であり、未知問題の正答率ではありません。', 'unseen_wording は質問文未学習、同じ用語の知識は学習済みの場合があります。']
