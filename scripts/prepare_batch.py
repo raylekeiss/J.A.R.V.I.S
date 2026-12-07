@@ -12,6 +12,17 @@ ROOT = Path(__file__).resolve().parents[1]
 PATTERNS = ['{}とは', '{}って何', '{}について教えて', '{}を説明して', '{}の意味を教えて', '{}を簡単に説明して', '{}を短くまとめて', '{}の基本を教えて', '{}の要点を教えて', '世界史でいう{}って何', '{}の説明をお願い', '{}を一言でいうと']
 
 
+def topic_names(fact):
+    """Reserve the canonical name and explicitly supplied aliases together."""
+    aliases = fact.get('aliases', [])
+    if not isinstance(aliases, list):
+        raise ValueError('aliases must be a list of nonempty strings')
+    names = [fact['topic'], *aliases]
+    if any(not isinstance(name, str) or not normalized(name) for name in names):
+        raise ValueError('topic and aliases must be nonempty strings')
+    return {normalized(name) for name in names}
+
+
 def prepare(root, facts_path, source_path, prefix):
     root, facts_path, source_path = map(Path, (root, facts_path, source_path))
     if not prefix or any(c not in 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-' for c in prefix):
@@ -20,25 +31,30 @@ def prepare(root, facts_path, source_path, prefix):
     if not facts or len(facts) % 29 or len(facts) > 290:
         raise ValueError('Supply 29 facts per file, up to 290 facts / 10 files')
     source = source_path.read_text(encoding='utf-8-sig')
-    used_topics = set(json.loads((root / 'data/sources/used_topics.json').read_text()))
+    used_topics = {normalized(t) for t in json.loads((root / 'data/sources/used_topics.json').read_text())}
     used_questions = set()
-    for p in [root / 'dialogues.jsonl', *sorted((root / 'inbox').glob('*.jsonl'))]:
-        used_questions.update(normalized(r['user']) for r in read_rows(p))
+    for p in [root / 'dialogues.jsonl', *sorted((root / 'inbox').glob('*.jsonl')), *sorted((root / 'added').glob('*.jsonl'))]:
+        for row in read_rows(p):
+            used_questions.add(normalized(row['user']))
+            if row['user'].endswith('とは'):
+                used_topics.add(normalized(row['user'][:-2]))
     for c in [json.loads(l) for l in (root / 'evaluation/cases.jsonl').read_text().splitlines() if l.strip()]:
         used_questions.add(normalized(c['user']))
     for p in (root / 'data/provenance').glob('*.json'):
-        used_topics.update(normalized(f['topic']) for f in json.loads(p.read_text())['facts'])
+        for fact in json.loads(p.read_text())['facts']:
+            used_topics.update(topic_names(fact))
     records, provenance = [], []
     for fact in facts:
         topic, answer = fact['topic'], fact['answer']
         quote = fact['source_excerpt']
         if not all(isinstance(v, str) and v.strip() for v in (topic, answer, quote)):
             raise ValueError('topic, answer and source_excerpt must be nonempty strings')
-        if normalized(topic) in used_topics:
-            raise ValueError(f'already used topic: {topic}')
+        names = topic_names(fact)
+        if names & used_topics:
+            raise ValueError(f'already used topic or alias: {topic}')
         if len(quote) < 8 or quote not in source:
             raise ValueError(f'exact source excerpt missing: {topic}')
-        used_topics.add(normalized(topic))
+        used_topics.update(names)
         questions = []
         for pattern in PATTERNS:
             q = pattern.format(topic)
