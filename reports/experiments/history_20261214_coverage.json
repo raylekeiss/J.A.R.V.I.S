@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-14",
+  "topics": [
+    "五代の後梁",
+    "サンヴィターレ聖堂",
+    "サンマルコ聖堂",
+    "ヴェネツィア共和国",
+    "フィレンツェ共和国",
+    "ミラノ公国",
+    "カスティリャ王国",
+    "アラゴン王国",
+    "スペイン王国",
+    "ロシア正教",
+    "自由市民",
+    "実在論",
+    "南チロル",
+    "エロイーズ",
+    "ヴェズレー大聖堂",
+    "ランス大聖堂",
+    "ケルン大聖堂",
+    "シャルトル大聖堂",
+    "カンタベリ大聖堂",
+    "サンドニ修道院",
+    "ドミニコ派",
+    "フランチェスコ派",
+    "ハリマンディルサーヒブ",
+    "メッカとメディナの保護権",
+    "ドイツ連邦",
+    "サルデーニャ王国",
+    "ラクスマン",
+    "レザノフ",
+    "鎮と市"
+  ],
+  "source_sha256": "502f0699124f40e7c5e73275dd017968d4299fae7469bc410d28f660edef8fd3",
+  "source_review": {
+    "review_date": "2026-12-14",
+    "method": "Answers checked against exact source excerpts and immediate context; no external facts added.",
+    "topic_count": 29,
+    "question_variants_per_topic": 10,
+    "excluded_existing_aliases": [
+      {
+        "candidate": "ハギアソフィア大聖堂",
+        "existing": "聖ソフィア大聖堂"
+      }
+    ]
+  },
+  "new_topic_count": 29,
+  "new_pairs": 290,
+  "derived_rehearsal_pairs": 174,
+  "canonical_replay_pairs": 978,
+  "tests_passed": 34,
+  "workflow_url": "https://github.com/raylekeiss/J.A.R.V.I.S/actions/runs/49178623143",
+  "total_training_rows": 17666,
+  "accepted": true,
+  "candidate_recipes_tried": 1,
+  "attempts": [
+    {
+      "steps": 3000,
+      "learning_rate": 0.0001,
+      "accepted": true,
+      "before": {
+        "daily_retention": {
+          "count": 12,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "dates_retention": {
+          "count": 8,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "history_retention": {
+          "count": 20,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "new_training_probe": {
+          "count": 20,
+          "exact": 0.0,
+          "digits_correct": 0.8,
+          "format_ok": 1.0,
+          "similarity": 0.2493361442282443
+        },
+        "previous_batch_retention_20261123": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261130": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261207": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "recent_history_retention": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "unseen_wording": {
+          "count": 41,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        }
+      },
+      "after": {
+        "daily_retention": {
+          "count": 12,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "dates_retention": {
+          "count": 8,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "history_retention": {
+          "count": 20,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "new_training_probe": {
+          "count": 20,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261123": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261130": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261207": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "recent_history_retention": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "unseen_wording": {
+          "count": 41,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        }
+      }
+    }
+  ],
+  "baseline_sha256": "72b2af71d9ea70465b26cf8075fc5d299238f8b1d0d19dcbf69c55556cc26b7f",
+  "candidate_sha256": "91ba588b2661e297d09884cf0e843ccaf41a9f7ad6b6778f01f8578dec344d3c",
+  "evaluation_sha256": "0d344c1ca7b18dd8afd9053d6fd5e01c47e952e326aa2ff4f05d26137f1fed85",
+  "all_new_training_examples_before": {
+    "all_290_training_examples": {
+      "count": 290,
+      "exact": 0.0,
+      "digits_correct": 0.5896551724137931,
+      "format_ok": 0.993103448275862,
+      "similarity": 0.26259577934178563
+    }
+  },
+  "all_new_training_examples_after": {
+    "all_290_training_examples": {
+      "count": 290,
+      "exact": 1.0,
+      "digits_correct": 1.0,
+      "format_ok": 1.0,
+      "similarity": 1.0
+    }
+  },
+  "published_commit": "983e054dbb7d8869b4d79c1635e906a38fa9c1c4",
+  "published_model_version": "20261213233640",
+  "public_binary_verified": true,
+  "public_model_binary_sha256": "232947fef8f1d956bdb84a4d5d8e0dda26bb848fa26189b04737dd746913d08c",
+  "limitations": "Training-example matches measure recall, not unknown-knowledge accuracy. Qwen trial weights were not trained."
+}
