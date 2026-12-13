@@ -5,18 +5,18 @@
   "mode": "incremental",
   "steps": 3000,
   "learning_rate": 0.0001,
-  "elapsed_seconds": 502.38,
+  "elapsed_seconds": 650.71,
   "retention_distillation": true,
   "retention_weight": 3.0,
   "rehearsal_pairs": 174,
   "conversation_replay_pairs": 864,
-  "canonical_replay_pairs": 949,
+  "canonical_replay_pairs": 978,
   "new_pairs": 290,
-  "merged_pairs": 17202,
-  "baseline_sha256": "6d0b1dc68de8dcb41121667c119371f3b92383f0b03ad7595909b4828f48eff6",
-  "evaluation_sha256": "79be72571f5973d974523205c8c08244d715dc32a23e6a52420f4b7bbd60e5f5",
+  "merged_pairs": 17666,
+  "baseline_sha256": "72b2af71d9ea70465b26cf8075fc5d299238f8b1d0d19dcbf69c55556cc26b7f",
+  "evaluation_sha256": "0d344c1ca7b18dd8afd9053d6fd5e01c47e952e326aa2ff4f05d26137f1fed85",
   "inputs": {
-    "inbox/history_20261207_01_290.jsonl": "668535244062a3eca3b327a1c4ed6e9b0781e2ab39b88615a7ad4bc409e4dbf3"
+    "inbox/history_20261214_01_290.jsonl": "0cc1d6a87e12c6604920f04b3649ef2be4d4133cfef1bb03fd4ae37d07b353b7"
   },
   "before": {
     "groups": {
@@ -44,9 +44,9 @@
       "new_training_probe": {
         "count": 20,
         "exact": 0.0,
-        "digits_correct": 0.95,
-        "format_ok": 0.75,
-        "similarity": 0.2093137582712735
+        "digits_correct": 0.8,
+        "format_ok": 1.0,
+        "similarity": 0.2493361442282443
       },
       "previous_batch_retention_20261123": {
         "count": 29,
@@ -56,6 +56,13 @@
         "similarity": 1.0
       },
       "previous_batch_retention_20261130": {
+        "count": 29,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "previous_batch_retention_20261207": {
         "count": 29,
         "exact": 1.0,
         "digits_correct": 1.0,
@@ -1759,204 +1766,494 @@
         "similarity": 1.0
       },
       {
-        "user": "アテナイ人の国制とは",
-        "assistant": "アリストテレスの著作です。",
-        "group": "new_training_probe",
-        "actual": "プラトが最盛期の王としたち山倒名です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.3125
-      },
-      {
-        "user": "アリストテレスの政治学とは",
-        "assistant": "アリストテレスが著した書物です。",
-        "group": "new_training_probe",
-        "actual": "コッシマドニがギリシアを拠点に成立した王です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.3076923076923077
-      },
-      {
-        "user": "エピクロス派とは",
-        "assistant": "必要な快楽を求め、不必要な快楽を避ける学派です。",
-        "group": "new_training_probe",
-        "actual": "化石住民衆の批判民族となどうともの代表れた社会です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.16
-      },
-      {
-        "user": "ドラクマ銀貨とは",
-        "assistant": "アレクサンドロス大王が共通貨幣として流通させた銀貨です。",
-        "group": "new_training_probe",
-        "actual": "小された明の自治です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.2564102564102564
-      },
-      {
-        "user": "ヘルメス像とは",
-        "assistant": "プラクシテレスによる古代ギリシアの彫刻です。",
-        "group": "new_training_probe",
-        "actual": "古代エジプトで発見された太陽を目指す言です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.22727272727272727
-      },
-      {
-        "user": "三段櫂船とは",
-        "assistant": "サラミスの海戦で無産市民が漕ぎ手となった船です。",
-        "group": "new_training_probe",
-        "actual": "",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": false,
-        "similarity": 0.0
-      },
-      {
-        "user": "三省とは",
-        "assistant": "唐の中央行政を担う中書省と門下省と尚書省です。",
-        "group": "new_training_probe",
-        "actual": "唐のうち六部のうち戸を実倭指させた実倭寇です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.2608695652173913
-      },
-      {
-        "user": "円銭とは",
-        "assistant": "戦国時代の中国で使われた貨幣の1つです。",
-        "group": "new_training_probe",
-        "actual": "春秋の畔の位を代に使われた木碑のにもにもしれるよう考え方です。",
-        "exact": false,
-        "digits_correct": false,
-        "format_ok": true,
-        "similarity": 0.35294117647058826
-      },
-      {
-        "user": "北周とは",
-        "assistant": "外戚の楊堅に禅譲し、隋に代わった王朝です。",
-        "group": "new_training_probe",
-        "actual": "洛邑に都を移した後の周です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.34285714285714286
-      },
-      {
-        "user": "史記とは",
-        "assistant": "司馬遷が記した紀伝体の歴史書です。",
-        "group": "new_training_probe",
-        "actual": "中国の趙信仰された軍隊です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.25806451612903225
-      },
-      {
-        "user": "唯物論とは",
-        "assistant": "世界を物質とその反応から成るものと考える立場です。",
-        "group": "new_training_probe",
-        "actual": "身分だって落ちもいた顕です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.20512820512820512
-      },
-      {
-        "user": "封王の制とは",
-        "assistant": "晋の武帝が一族を王に任じ、軍事権を与えた制度です。",
-        "group": "new_training_probe",
-        "actual": "明で皇帝戸籍をもとに徴税をて籍する制度です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.3829787234042553
-      },
-      {
-        "user": "州県制とは",
-        "assistant": "唐の地方行政を府や道や州や県に区分する制度です。",
-        "group": "new_training_probe",
-        "actual": "軍機処を設置した清の皇帝です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.20512820512820512
-      },
-      {
-        "user": "春暁とは",
-        "assistant": "春眠暁を覚えずで知られる孟浩然の詩です。",
-        "group": "new_training_probe",
-        "actual": "文人の文字作品で知られる文字です。宋の文字やつなの保護です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": false,
-        "similarity": 0.32
-      },
-      {
-        "user": "春望とは",
-        "assistant": "安史の乱以降に杜甫が詠んだ詩です。",
-        "group": "new_training_probe",
-        "actual": "ヒッタイトにえたむ世界の救名命での一定を集めるとさせじるというれたです。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.1509433962264151
-      },
-      {
-        "user": "瀕死のガリア人とは",
-        "assistant": "曲線美を特徴とするヘレニズム時代の彫刻です。",
-        "group": "new_training_probe",
-        "actual": "",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": false,
-        "similarity": 0.0
-      },
-      {
         "user": "灰陶とは",
         "assistant": "厚手でもろい粗製の土器です。",
-        "group": "new_training_probe",
-        "actual": "",
-        "exact": false,
+        "group": "previous_batch_retention_20261207",
+        "actual": "厚手でもろい粗製の土器です。",
+        "exact": true,
         "digits_correct": true,
-        "format_ok": false,
-        "similarity": 0.0
+        "format_ok": true,
+        "similarity": 1.0
       },
       {
         "user": "白陶とは",
         "assistant": "殷の遺跡から青銅器とともに見つかった陶器です。",
-        "group": "new_training_probe",
-        "actual": "思明の道の一つで知られる菩人の思想家です。",
-        "exact": false,
+        "group": "previous_batch_retention_20261207",
+        "actual": "殷の遺跡から青銅器とともに見つかった陶器です。",
+        "exact": true,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.22727272727272727
+        "similarity": 1.0
+      },
+      {
+        "user": "円銭とは",
+        "assistant": "戦国時代の中国で使われた貨幣の1つです。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "戦国時代の中国で使われた貨幣の1つです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "史記とは",
+        "assistant": "司馬遷が記した紀伝体の歴史書です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "司馬遷が記した紀伝体の歴史書です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "漢書とは",
+        "assistant": "班固が記した紀伝体の歴史書です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "班固が記した紀伝体の歴史書です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "御史大夫とは",
+        "assistant": "官吏を監督する御史台の長官です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "官吏を監督する御史台の長官です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "州県制とは",
+        "assistant": "唐の地方行政を府や道や州や県に区分する制度です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "唐の地方行政を府や道や州や県に区分する制度です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "白村江の戦いとは",
+        "assistant": "663年に日本軍が唐と新羅の連合軍に敗れた戦いです。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "663年に日本軍が唐と新羅の連合軍に敗れた戦いです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "安禄山の大燕とは",
+        "assistant": "安禄山が洛陽で即位して定めた国号です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "安禄山が洛陽で即位して定めた国号です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "春望とは",
+        "assistant": "安史の乱以降に杜甫が詠んだ詩です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "安史の乱以降に杜甫が詠んだ詩です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "春暁とは",
+        "assistant": "春眠暁を覚えずで知られる孟浩然の詩です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "春眠暁を覚えずで知られる孟浩然の詩です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "長恨歌とは",
+        "assistant": "玄宗と楊貴妃の関係を描いた白居易の詩です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "玄宗と楊貴妃の関係を描いた白居易の詩です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "三省とは",
+        "assistant": "唐の中央行政を担う中書省と門下省と尚書省です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "唐の中央行政を担う中書省と門下省と尚書省です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "丁男とは",
+        "assistant": "隋や唐の均田制で土地の支給対象となった成年男子です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "隋や唐の均田制で土地の支給対象となった成年男子です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "北周とは",
+        "assistant": "外戚の楊堅に禅譲し、隋に代わった王朝です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "外戚の楊堅に禅譲し、隋に代わった王朝です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "封王の制とは",
+        "assistant": "晋の武帝が一族を王に任じ、軍事権を与えた制度です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "晋の武帝が一族を王に任じ、軍事権を与えた制度です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ソクラテスの弁明とは",
+        "assistant": "ソクラテスの弟子プラトンの著作です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "ソクラテスの弟子プラトンの著作です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "アリストテレスの政治学とは",
+        "assistant": "アリストテレスが著した書物です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "アリストテレスが著した書物です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "アテナイ人の国制とは",
+        "assistant": "アリストテレスの著作です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "アリストテレスの著作です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ヘルメス像とは",
+        "assistant": "プラクシテレスによる古代ギリシアの彫刻です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "プラクシテレスによる古代ギリシアの彫刻です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "瀕死のガリア人とは",
+        "assistant": "曲線美を特徴とするヘレニズム時代の彫刻です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "曲線美を特徴とするヘレニズム時代の彫刻です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ドラクマ銀貨とは",
+        "assistant": "アレクサンドロス大王が共通貨幣として流通させた銀貨です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "アレクサンドロス大王が共通貨幣として流通させた銀貨です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "唯物論とは",
+        "assistant": "世界を物質とその反応から成るものと考える立場です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "世界を物質とその反応から成るものと考える立場です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "エピクロス派とは",
+        "assistant": "必要な快楽を求め、不必要な快楽を避ける学派です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "必要な快楽を求め、不必要な快楽を避ける学派です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "三段櫂船とは",
+        "assistant": "サラミスの海戦で無産市民が漕ぎ手となった船です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "サラミスの海戦で無産市民が漕ぎ手となった船です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "債務奴隷とは",
+        "assistant": "借金のために身分を失って奴隷となった人です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "借金のために身分を失って奴隷となった人です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "重装歩兵とは",
+        "assistant": "古代ギリシアでファランクスを構成した兵士です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "古代ギリシアでファランクスを構成した兵士です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "双務的契約とは",
+        "assistant": "主君と家臣が互いに義務を負う封建社会の契約関係です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "主君と家臣が互いに義務を負う封建社会の契約関係です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
       },
       {
         "user": "秦の孝公とは",
         "assistant": "商鞅を登用し、変法を進めた秦の君主です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "商鞅を登用し、変法を進めた秦の君主です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "アラゴン王国とは",
+        "assistant": "カスティリャ王国と合併してスペイン王国を形成した王国です。",
         "group": "new_training_probe",
-        "actual": "春秋の五覇の一人とされる中国です。",
+        "actual": "アックサファ置からに影響力を馬とした王朝です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.2692307692307692
+      },
+      {
+        "user": "エロイーズとは",
+        "assistant": "アベラールとの往復書簡で文学上知られる人物です。",
+        "group": "new_training_probe",
+        "actual": "6世が落が知られる国際は、料理する流です。",
+        "exact": false,
+        "digits_correct": false,
+        "format_ok": true,
+        "similarity": 0.3111111111111111
+      },
+      {
+        "user": "カスティリャ王国とは",
+        "assistant": "アラゴン王国と合併してスペイン王国を形成した王国です。",
+        "group": "new_training_probe",
+        "actual": "スペイン人のヴァヒで教皇です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.3333333333333333
+      },
+      {
+        "user": "ケルン大聖堂とは",
+        "assistant": "ライン川中流にあるゴシック様式の大聖堂です。",
+        "group": "new_training_probe",
+        "actual": "ットニーが西アッヒッヒッヒの軍を結びとした近です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.2127659574468085
+      },
+      {
+        "user": "サルデーニャ王国とは",
+        "assistant": "カヴールを首相に登用し、イタリア統一を進めた王国です。",
+        "group": "new_training_probe",
+        "actual": "ハンティーアを朝のマウテオスク様式を定めた人朝です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.3018867924528302
+      },
+      {
+        "user": "サンヴィターレ聖堂とは",
+        "assistant": "ラヴェンナにあるビザンツ様式の代表的な聖堂です。",
+        "group": "new_training_probe",
+        "actual": "ツタンテンに選出したナしたナしたダナ教の聖堂です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.2857142857142857
+      },
+      {
+        "user": "スペイン王国とは",
+        "assistant": "カスティリャ王国とアラゴン王国の合併で成立した王国です。",
+        "group": "new_training_probe",
+        "actual": "スラーム1世界を通して構成する職業などです。",
+        "exact": false,
+        "digits_correct": false,
+        "format_ok": true,
+        "similarity": 0.24
+      },
+      {
+        "user": "ドイツ連邦とは",
+        "assistant": "ウィーン会議で成立したドイツ諸邦の連合です。",
+        "group": "new_training_probe",
+        "actual": "交響曲の父と呼ばれる神を特徴とするイタリアの画家です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.16326530612244897
+      },
+      {
+        "user": "ドミニコ派とは",
+        "assistant": "典礼問題でイエズス会の布教方法を非難した一派です。",
+        "group": "new_training_probe",
+        "actual": "フランス革命軍にカールレオス王としたロックストーマケった同盟です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.20689655172413793
+      },
+      {
+        "user": "ハリマンディルサーヒブとは",
+        "assistant": "アムリットサールにあるシク教の総本山です。",
+        "group": "new_training_probe",
+        "actual": "ハンの教皇がカンタンの絶名です。",
         "exact": false,
         "digits_correct": true,
         "format_ok": true,
         "similarity": 0.21621621621621623
       },
       {
-        "user": "長恨歌とは",
-        "assistant": "玄宗と楊貴妃の関係を描いた白居易の詩です。",
+        "user": "メッカとメディナの保護権とは",
+        "assistant": "オスマン帝国が獲得したイスラームの二大聖地を保護する権利です。",
         "group": "new_training_probe",
-        "actual": "",
+        "actual": "コンを倒してインキンの絵画です。",
         "exact": false,
         "digits_correct": true,
-        "format_ok": false,
-        "similarity": 0.0
+        "format_ok": true,
+        "similarity": 0.2127659574468085
+      },
+      {
+        "user": "ラクスマンとは",
+        "assistant": "大黒屋光太夫を伴い根室に来航したロシア使節です。",
+        "group": "new_training_probe",
+        "actual": "万物の根源を空気と考えた自然哲学者です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.22727272727272727
+      },
+      {
+        "user": "ランス大聖堂とは",
+        "assistant": "ゴシック様式の代表的な建築の1つです。",
+        "group": "new_training_probe",
+        "actual": "フランス革命期にロヴィーマの議されたナです。",
+        "exact": false,
+        "digits_correct": false,
+        "format_ok": true,
+        "similarity": 0.1951219512195122
+      },
+      {
+        "user": "レザノフとは",
+        "assistant": "アレクサンドル1世が長崎へ派遣したロシアの使節です。",
+        "group": "new_training_probe",
+        "actual": "フェニキリの時代に現を大聖堂ぼしてオンツ様式ークス士身分った築を建築言です。",
+        "exact": false,
+        "digits_correct": false,
+        "format_ok": true,
+        "similarity": 0.125
+      },
+      {
+        "user": "ロシア正教とは",
+        "assistant": "ビザンツのギリシア正教の伝統をロシアで継承した教会です。",
+        "group": "new_training_probe",
+        "actual": "ネスクサンドニアにあるギリシアの教師です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.40816326530612246
+      },
+      {
+        "user": "ヴェネツィア共和国とは",
+        "assistant": "東方貿易で栄えた北イタリアの都市国家です。",
+        "group": "new_training_probe",
+        "actual": "人がフラリを称したイェニスの駅です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.2564102564102564
+      },
+      {
+        "user": "五代の後梁とは",
+        "assistant": "五代十国の五代で最初に成立した華北の王朝です。",
+        "group": "new_training_probe",
+        "actual": "安史を開きる教がとした時代です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.2564102564102564
+      },
+      {
+        "user": "南チロルとは",
+        "assistant": "イタリア統一後もオーストリア領に残ったイタリア人居住地域です。",
+        "group": "new_training_probe",
+        "actual": "アメリカの南北が南住しないです。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.2553191489361702
+      },
+      {
+        "user": "実在論とは",
+        "assistant": "普遍の実在を認める、アンセルムスらの立場です。",
+        "group": "new_training_probe",
+        "actual": "人間の本性は悪であるとする性悪説を唱えた儒家の思想家です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.23076923076923078
+      },
+      {
+        "user": "鎮と市とは",
+        "assistant": "宋代に草市を中心として発展した地方都市です。",
+        "group": "new_training_probe",
+        "actual": "古代エジプトであった小規模な地域国家です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.27906976744186046
       }
     ]
   },
@@ -2004,6 +2301,13 @@
         "format_ok": 1.0,
         "similarity": 1.0
       },
+      "previous_batch_retention_20261207": {
+        "count": 29,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
       "recent_history_retention": {
         "count": 29,
         "exact": 1.0,
@@ -3701,169 +4005,9 @@
         "similarity": 1.0
       },
       {
-        "user": "アテナイ人の国制とは",
-        "assistant": "アリストテレスの著作です。",
-        "group": "new_training_probe",
-        "actual": "アリストテレスの著作です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "アリストテレスの政治学とは",
-        "assistant": "アリストテレスが著した書物です。",
-        "group": "new_training_probe",
-        "actual": "アリストテレスが著した書物です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "エピクロス派とは",
-        "assistant": "必要な快楽を求め、不必要な快楽を避ける学派です。",
-        "group": "new_training_probe",
-        "actual": "必要な快楽を求め、不必要な快楽を避ける学派です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "ドラクマ銀貨とは",
-        "assistant": "アレクサンドロス大王が共通貨幣として流通させた銀貨です。",
-        "group": "new_training_probe",
-        "actual": "アレクサンドロス大王が共通貨幣として流通させた銀貨です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "ヘルメス像とは",
-        "assistant": "プラクシテレスによる古代ギリシアの彫刻です。",
-        "group": "new_training_probe",
-        "actual": "プラクシテレスによる古代ギリシアの彫刻です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "三段櫂船とは",
-        "assistant": "サラミスの海戦で無産市民が漕ぎ手となった船です。",
-        "group": "new_training_probe",
-        "actual": "サラミスの海戦で無産市民が漕ぎ手となった船です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "三省とは",
-        "assistant": "唐の中央行政を担う中書省と門下省と尚書省です。",
-        "group": "new_training_probe",
-        "actual": "唐の中央行政を担う中書省と門下省と尚書省です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "円銭とは",
-        "assistant": "戦国時代の中国で使われた貨幣の1つです。",
-        "group": "new_training_probe",
-        "actual": "戦国時代の中国で使われた貨幣の1つです。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "北周とは",
-        "assistant": "外戚の楊堅に禅譲し、隋に代わった王朝です。",
-        "group": "new_training_probe",
-        "actual": "外戚の楊堅に禅譲し、隋に代わった王朝です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "史記とは",
-        "assistant": "司馬遷が記した紀伝体の歴史書です。",
-        "group": "new_training_probe",
-        "actual": "司馬遷が記した紀伝体の歴史書です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "唯物論とは",
-        "assistant": "世界を物質とその反応から成るものと考える立場です。",
-        "group": "new_training_probe",
-        "actual": "世界を物質とその反応から成るものと考える立場です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "封王の制とは",
-        "assistant": "晋の武帝が一族を王に任じ、軍事権を与えた制度です。",
-        "group": "new_training_probe",
-        "actual": "晋の武帝が一族を王に任じ、軍事権を与えた制度です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "州県制とは",
-        "assistant": "唐の地方行政を府や道や州や県に区分する制度です。",
-        "group": "new_training_probe",
-        "actual": "唐の地方行政を府や道や州や県に区分する制度です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "春暁とは",
-        "assistant": "春眠暁を覚えずで知られる孟浩然の詩です。",
-        "group": "new_training_probe",
-        "actual": "春眠暁を覚えずで知られる孟浩然の詩です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "春望とは",
-        "assistant": "安史の乱以降に杜甫が詠んだ詩です。",
-        "group": "new_training_probe",
-        "actual": "安史の乱以降に杜甫が詠んだ詩です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "瀕死のガリア人とは",
-        "assistant": "曲線美を特徴とするヘレニズム時代の彫刻です。",
-        "group": "new_training_probe",
-        "actual": "曲線美を特徴とするヘレニズム時代の彫刻です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
         "user": "灰陶とは",
         "assistant": "厚手でもろい粗製の土器です。",
-        "group": "new_training_probe",
+        "group": "previous_batch_retention_20261207",
         "actual": "厚手でもろい粗製の土器です。",
         "exact": true,
         "digits_correct": true,
@@ -3873,7 +4017,7 @@
       {
         "user": "白陶とは",
         "assistant": "殷の遺跡から青銅器とともに見つかった陶器です。",
-        "group": "new_training_probe",
+        "group": "previous_batch_retention_20261207",
         "actual": "殷の遺跡から青銅器とともに見つかった陶器です。",
         "exact": true,
         "digits_correct": true,
@@ -3881,10 +4025,90 @@
         "similarity": 1.0
       },
       {
-        "user": "秦の孝公とは",
-        "assistant": "商鞅を登用し、変法を進めた秦の君主です。",
-        "group": "new_training_probe",
-        "actual": "商鞅を登用し、変法を進めた秦の君主です。",
+        "user": "円銭とは",
+        "assistant": "戦国時代の中国で使われた貨幣の1つです。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "戦国時代の中国で使われた貨幣の1つです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "史記とは",
+        "assistant": "司馬遷が記した紀伝体の歴史書です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "司馬遷が記した紀伝体の歴史書です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "漢書とは",
+        "assistant": "班固が記した紀伝体の歴史書です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "班固が記した紀伝体の歴史書です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "御史大夫とは",
+        "assistant": "官吏を監督する御史台の長官です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "官吏を監督する御史台の長官です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "州県制とは",
+        "assistant": "唐の地方行政を府や道や州や県に区分する制度です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "唐の地方行政を府や道や州や県に区分する制度です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "白村江の戦いとは",
+        "assistant": "663年に日本軍が唐と新羅の連合軍に敗れた戦いです。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "663年に日本軍が唐と新羅の連合軍に敗れた戦いです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "安禄山の大燕とは",
+        "assistant": "安禄山が洛陽で即位して定めた国号です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "安禄山が洛陽で即位して定めた国号です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "春望とは",
+        "assistant": "安史の乱以降に杜甫が詠んだ詩です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "安史の乱以降に杜甫が詠んだ詩です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "春暁とは",
+        "assistant": "春眠暁を覚えずで知られる孟浩然の詩です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "春眠暁を覚えずで知られる孟浩然の詩です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
@@ -3893,8 +4117,378 @@
       {
         "user": "長恨歌とは",
         "assistant": "玄宗と楊貴妃の関係を描いた白居易の詩です。",
-        "group": "new_training_probe",
+        "group": "previous_batch_retention_20261207",
         "actual": "玄宗と楊貴妃の関係を描いた白居易の詩です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "三省とは",
+        "assistant": "唐の中央行政を担う中書省と門下省と尚書省です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "唐の中央行政を担う中書省と門下省と尚書省です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "丁男とは",
+        "assistant": "隋や唐の均田制で土地の支給対象となった成年男子です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "隋や唐の均田制で土地の支給対象となった成年男子です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "北周とは",
+        "assistant": "外戚の楊堅に禅譲し、隋に代わった王朝です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "外戚の楊堅に禅譲し、隋に代わった王朝です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "封王の制とは",
+        "assistant": "晋の武帝が一族を王に任じ、軍事権を与えた制度です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "晋の武帝が一族を王に任じ、軍事権を与えた制度です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ソクラテスの弁明とは",
+        "assistant": "ソクラテスの弟子プラトンの著作です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "ソクラテスの弟子プラトンの著作です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "アリストテレスの政治学とは",
+        "assistant": "アリストテレスが著した書物です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "アリストテレスが著した書物です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "アテナイ人の国制とは",
+        "assistant": "アリストテレスの著作です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "アリストテレスの著作です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ヘルメス像とは",
+        "assistant": "プラクシテレスによる古代ギリシアの彫刻です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "プラクシテレスによる古代ギリシアの彫刻です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "瀕死のガリア人とは",
+        "assistant": "曲線美を特徴とするヘレニズム時代の彫刻です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "曲線美を特徴とするヘレニズム時代の彫刻です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ドラクマ銀貨とは",
+        "assistant": "アレクサンドロス大王が共通貨幣として流通させた銀貨です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "アレクサンドロス大王が共通貨幣として流通させた銀貨です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "唯物論とは",
+        "assistant": "世界を物質とその反応から成るものと考える立場です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "世界を物質とその反応から成るものと考える立場です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "エピクロス派とは",
+        "assistant": "必要な快楽を求め、不必要な快楽を避ける学派です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "必要な快楽を求め、不必要な快楽を避ける学派です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "三段櫂船とは",
+        "assistant": "サラミスの海戦で無産市民が漕ぎ手となった船です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "サラミスの海戦で無産市民が漕ぎ手となった船です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "債務奴隷とは",
+        "assistant": "借金のために身分を失って奴隷となった人です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "借金のために身分を失って奴隷となった人です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "重装歩兵とは",
+        "assistant": "古代ギリシアでファランクスを構成した兵士です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "古代ギリシアでファランクスを構成した兵士です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "双務的契約とは",
+        "assistant": "主君と家臣が互いに義務を負う封建社会の契約関係です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "主君と家臣が互いに義務を負う封建社会の契約関係です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "秦の孝公とは",
+        "assistant": "商鞅を登用し、変法を進めた秦の君主です。",
+        "group": "previous_batch_retention_20261207",
+        "actual": "商鞅を登用し、変法を進めた秦の君主です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "アラゴン王国とは",
+        "assistant": "カスティリャ王国と合併してスペイン王国を形成した王国です。",
+        "group": "new_training_probe",
+        "actual": "カスティリャ王国と合併してスペイン王国を形成した王国です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "エロイーズとは",
+        "assistant": "アベラールとの往復書簡で文学上知られる人物です。",
+        "group": "new_training_probe",
+        "actual": "アベラールとの往復書簡で文学上知られる人物です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "カスティリャ王国とは",
+        "assistant": "アラゴン王国と合併してスペイン王国を形成した王国です。",
+        "group": "new_training_probe",
+        "actual": "アラゴン王国と合併してスペイン王国を形成した王国です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ケルン大聖堂とは",
+        "assistant": "ライン川中流にあるゴシック様式の大聖堂です。",
+        "group": "new_training_probe",
+        "actual": "ライン川中流にあるゴシック様式の大聖堂です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "サルデーニャ王国とは",
+        "assistant": "カヴールを首相に登用し、イタリア統一を進めた王国です。",
+        "group": "new_training_probe",
+        "actual": "カヴールを首相に登用し、イタリア統一を進めた王国です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "サンヴィターレ聖堂とは",
+        "assistant": "ラヴェンナにあるビザンツ様式の代表的な聖堂です。",
+        "group": "new_training_probe",
+        "actual": "ラヴェンナにあるビザンツ様式の代表的な聖堂です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "スペイン王国とは",
+        "assistant": "カスティリャ王国とアラゴン王国の合併で成立した王国です。",
+        "group": "new_training_probe",
+        "actual": "カスティリャ王国とアラゴン王国の合併で成立した王国です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ドイツ連邦とは",
+        "assistant": "ウィーン会議で成立したドイツ諸邦の連合です。",
+        "group": "new_training_probe",
+        "actual": "ウィーン会議で成立したドイツ諸邦の連合です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ドミニコ派とは",
+        "assistant": "典礼問題でイエズス会の布教方法を非難した一派です。",
+        "group": "new_training_probe",
+        "actual": "典礼問題でイエズス会の布教方法を非難した一派です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ハリマンディルサーヒブとは",
+        "assistant": "アムリットサールにあるシク教の総本山です。",
+        "group": "new_training_probe",
+        "actual": "アムリットサールにあるシク教の総本山です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "メッカとメディナの保護権とは",
+        "assistant": "オスマン帝国が獲得したイスラームの二大聖地を保護する権利です。",
+        "group": "new_training_probe",
+        "actual": "オスマン帝国が獲得したイスラームの二大聖地を保護する権利です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ラクスマンとは",
+        "assistant": "大黒屋光太夫を伴い根室に来航したロシア使節です。",
+        "group": "new_training_probe",
+        "actual": "大黒屋光太夫を伴い根室に来航したロシア使節です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ランス大聖堂とは",
+        "assistant": "ゴシック様式の代表的な建築の1つです。",
+        "group": "new_training_probe",
+        "actual": "ゴシック様式の代表的な建築の1つです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "レザノフとは",
+        "assistant": "アレクサンドル1世が長崎へ派遣したロシアの使節です。",
+        "group": "new_training_probe",
+        "actual": "アレクサンドル1世が長崎へ派遣したロシアの使節です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ロシア正教とは",
+        "assistant": "ビザンツのギリシア正教の伝統をロシアで継承した教会です。",
+        "group": "new_training_probe",
+        "actual": "ビザンツのギリシア正教の伝統をロシアで継承した教会です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ヴェネツィア共和国とは",
+        "assistant": "東方貿易で栄えた北イタリアの都市国家です。",
+        "group": "new_training_probe",
+        "actual": "東方貿易で栄えた北イタリアの都市国家です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "五代の後梁とは",
+        "assistant": "五代十国の五代で最初に成立した華北の王朝です。",
+        "group": "new_training_probe",
+        "actual": "五代十国の五代で最初に成立した華北の王朝です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "南チロルとは",
+        "assistant": "イタリア統一後もオーストリア領に残ったイタリア人居住地域です。",
+        "group": "new_training_probe",
+        "actual": "イタリア統一後もオーストリア領に残ったイタリア人居住地域です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "実在論とは",
+        "assistant": "普遍の実在を認める、アンセルムスらの立場です。",
+        "group": "new_training_probe",
+        "actual": "普遍の実在を認める、アンセルムスらの立場です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "鎮と市とは",
+        "assistant": "宋代に草市を中心として発展した地方都市です。",
+        "group": "new_training_probe",
+        "actual": "宋代に草市を中心として発展した地方都市です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
@@ -3902,5 +4496,5 @@
       }
     ]
   },
-  "candidate_sha256": "72b2af71d9ea70465b26cf8075fc5d299238f8b1d0d19dcbf69c55556cc26b7f"
+  "candidate_sha256": "91ba588b2661e297d09884cf0e843ccaf41a9f7ad6b6778f01f8578dec344d3c"
 }
