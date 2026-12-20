@@ -3,7 +3,7 @@
 採用: True
 追加: 290組 / 学習: 3000ステップ
 既習事項の言い換え復習: 174組
-既存の定義質問の復習: 978組
+既存の定義質問の復習: 1007組
 
 | 評価区分 | 学習前の完全一致 | 学習後の完全一致 |
 |---|---:|---:|
@@ -14,6 +14,7 @@
 | previous_batch_retention_20261123 | 100.0% | 100.0% |
 | previous_batch_retention_20261130 | 100.0% | 100.0% |
 | previous_batch_retention_20261207 | 100.0% | 100.0% |
+| previous_batch_retention_20261214 | 100.0% | 100.0% |
 | recent_history_retention | 100.0% | 100.0% |
 | unseen_wording | 100.0% | 100.0% |
 
