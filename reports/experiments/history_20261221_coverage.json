@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-21",
+  "topics": [
+    "バベルの塔",
+    "バビロン第一王朝",
+    "アメンラー",
+    "十進法",
+    "ラウレイオン銀山",
+    "ミレトス",
+    "マケドニア王国",
+    "ロムルス",
+    "レムス",
+    "ヌミディア",
+    "ザクセン人",
+    "ユトランド半島",
+    "ルーシ族",
+    "ズルヒッジャ",
+    "後唐",
+    "後晋",
+    "後周",
+    "藩部",
+    "パロス港",
+    "ジェノヴァ",
+    "トリエステ",
+    "テキサス州",
+    "有益なる怠慢",
+    "レオポルト2世",
+    "フリードリヒヴィルヘルム2世",
+    "財産権",
+    "領主裁判権",
+    "中世都市の自治権",
+    "半円形アーチ"
+  ],
+  "source_sha256": "502f0699124f40e7c5e73275dd017968d4299fae7469bc410d28f660edef8fd3",
+  "source_review": {
+    "completed": true,
+    "method": "Each of the 29 answers was compared with its exact excerpt in the supplied world-history print. No external factual additions. Source wording suggesting legendary narratives remains explicitly attributed to the named work.",
+    "source_access": "Existing workspace copy of the user-provided print, identified by source hash.",
+    "excluded_existing_aliases": [
+      "ガザ―リー is already covered by ガザーリー",
+      "シュレジエン地方 is already covered by シュレジエン",
+      "メンフィス is already covered"
+    ],
+    "excluded_uncertain_items": [
+      "ディスコポーロス: attribution in the print is questionable",
+      "尖塔アーチ: terminology in the print is questionable",
+      "ラプラプ: geographic context in the print is ambiguous"
+    ]
+  },
+  "new_topic_count": 29,
+  "new_pairs": 290,
+  "derived_rehearsal_pairs": 174,
+  "canonical_replay_pairs": 1007,
+  "tests_passed": 34,
+  "workflow_url": "https://github.com/raylekeiss/J.A.R.V.I.S/actions/runs/50694418460",
+  "total_training_rows": 18130,
+  "accepted": true,
+  "candidate_recipes_tried": 1,
+  "attempts": [
+    {
+      "steps": 3000,
+      "learning_rate": 0.0001,
+      "accepted": true,
+      "before": {
+        "daily_retention": {
+          "count": 12,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "dates_retention": {
+          "count": 8,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "history_retention": {
+          "count": 20,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "new_training_probe": {
+          "count": 20,
+          "exact": 0.0,
+          "digits_correct": 0.7,
+          "format_ok": 0.85,
+          "similarity": 0.23332911399690204
+        },
+        "previous_batch_retention_20261123": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261130": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261207": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261214": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "recent_history_retention": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "unseen_wording": {
+          "count": 41,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        }
+      },
+      "after": {
+        "daily_retention": {
+          "count": 12,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "dates_retention": {
+          "count": 8,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "history_retention": {
+          "count": 20,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "new_training_probe": {
+          "count": 20,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261123": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261130": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261207": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261214": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "recent_history_retention": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "unseen_wording": {
+          "count": 41,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        }
+      }
+    }
+  ],
+  "baseline_sha256": "91ba588b2661e297d09884cf0e843ccaf41a9f7ad6b6778f01f8578dec344d3c",
+  "candidate_sha256": "643020da689719f2c676d2434489b7ff688023c15d858dfb74e2b8179c18066b",
+  "evaluation_sha256": "36543224ef4ad557d94d34d1738724696e9fe6f5fb9fbf1461e56b9d1661b205",
+  "all_new_training_examples_before": {
+    "all_290_training_examples": {
+      "count": 290,
+      "exact": 0.0,
+      "digits_correct": 0.6586206896551724,
+      "format_ok": 0.9275862068965517,
+      "similarity": 0.22416888285040806
+    }
+  },
+  "all_new_training_examples_after": {
+    "all_290_training_examples": {
+      "count": 290,
+      "exact": 1.0,
+      "digits_correct": 1.0,
+      "format_ok": 1.0,
+      "similarity": 1.0
+    }
+  },
+  "published_commit": "59bfd0da0bb2d1bb3a7dbe277e314453814e7a65",
+  "published_model_version": "20261220233558",
+  "public_binary_verified": true,
+  "public_model_binary_sha256": "04c3f31c77468193f6f54a78a89ef958f42d7027c8d8c1d7db5fcfd75ddc0706",
+  "limitations": "Training-example matches measure recall, not unknown-knowledge accuracy. Qwen trial weights were not trained.",
+  "format_audit": {
+    "rows": 290,
+    "groups_of_ten": 29,
+    "question_max_chars": 23,
+    "answer_max_chars": 35,
+    "same_answer_in_each_group": true,
+    "prepare_batch_passed": true
+  }
+}
