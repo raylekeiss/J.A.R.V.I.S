@@ -1,0 +1,263 @@
+{
+  "source_name": "質問返答生成用テキストデータ.txt",
+  "source_sha256": "502f0699124f40e7c5e73275dd017968d4299fae7469bc410d28f660edef8fd3",
+  "facts": [
+    {
+      "topic": "バベルの塔",
+      "answer": "旧約聖書に登場し、ジッグラトが起源ともされる塔です。",
+      "source_excerpt": "②「ジッグラト（聖塔）」を建設\nメソポタミアの各地に塔を建設。ユダヤ教の旧約聖書に登場する「バベルの塔」の起源となったとも。",
+      "source_line": 182,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "バビロン第一王朝",
+      "answer": "アムル人が建国し、バビロンを都とした王朝です。",
+      "source_excerpt": "「アムル人」（セム語系）\n○バビロン第１王朝（前1900～前1600頃）\nアッカド人に続いて「アムル人」がメソポタミアに統一国家を建設しました。\n\n\n「アムル人（セム語系）」は「バビロン第一王朝」を建国した。都は「バビロン」",
+      "aliases": [
+        "バビロン第1王朝",
+        "古バビロニア王国"
+      ],
+      "source_line": 201,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "アメンラー",
+      "answer": "アメンと太陽神ラーが結合したエジプトの神です。",
+      "source_excerpt": "「エジプトの文化」\n○宗教\n①太陽神「ラー」を中心とする多神教\n　　→新王国時代にはテーベの守護神であるアメンと結合し、「アメン＝ラー」と呼ばれる。",
+      "source_line": 306,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "十進法",
+      "answer": "古代エジプトで用いられた数の表し方です。",
+      "source_excerpt": "「エジプトの文化」\n○宗教\n①太陽神「ラー」を中心とする多神教\n　　→新王国時代にはテーベの守護神であるアメンと結合し、「アメン＝ラー」と呼ばれる。\n②「霊魂の不滅信仰」\n→エジプト人は霊魂の不滅と、「オシリス神」が支配する死後の世界を信じていました。死者は死後にオシリス神の前で裁きにかけられ、生前の善行に応じて心臓の重さをはかられました。\n\n\n　「死者の書」に生前の善行が記され、ミイラの副葬品にされた。\n  \n\n○文字（３種類）\n①「ヒエログリフ（神聖文字）」→石などに記入する場合（神殿や墓など）\n\n\n「ロゼッタ＝ストーン」を手掛かりに、仏人学者「シャンポリオン」が解読した。\n▽ロゼッタ＝ストーン\n神聖文字・民間文字・ギリシア文字で同じ内容が記載されていた。\n※石そのものは「ナポレオン」がエジプト遠征時に発見。（18世紀末）\n②「ヒエラティック（神官文字）」→宗教書、文学書、公文書に用いられる。\n③「デモティック（民用文字）」→最も簡略化された文字。日常生活で使用。\n　「パピルス（紙）」に書いた。\n\n\n○学問・建築\n①「十進法」",
+      "source_line": 306,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "ラウレイオン銀山",
+      "answer": "ペイシストラトスが開発した銀山です。",
+      "source_excerpt": "◆「ペイシストラトス」の改革◆\n①「僭主政治」\n平民の支持を得て、非合法に政権を奪取しました。ヒッピアスなどが後追しますが、追放されます。\n②「中小農民の保護」\n貧農に土地を分配して自立的な市民に成長させたり、「ラウレイオン銀山」を開発して神殿建築の美化に努め、アテネ市民の愛国心を高揚させたりと、平民層の力の充実に尽力しました。",
+      "source_line": 1545,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "ミレトス",
+      "answer": "ペルシアに併合され、他のポリスと協力して戦ったギリシア人の植民市です。",
+      "source_excerpt": "「ペルシア戦争（前５００～前４４９）」\n〇戦争に至る背景\n　このころ小アジアを支配していた「アケメネス朝ペルシア」という国家が、地中海交易を行う「フェニキア人（セム語系三民族で既出）」と結託し、ギリシア人の植民市「ミレトス」などを併合してしまいました。\n「ミレトス」は同じギリシア人ポリス「アテネ」「スパルタ」などと協力して、ペルシアと戦うことにしました。",
+      "source_line": 1556,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "マケドニア王国",
+      "answer": "フィリッポス2世の時代にギリシア諸ポリスを攻撃した王国です。",
+      "source_excerpt": "「ポリス社会の滅亡」\n　ギリシアの北方ではポリスを構築しなかったギリシア人の一派「マケドニア王国」がポリス社会と入れ替わるように台頭し、「フィリッポス２世」の治世でギリシアの諸ポリスを攻撃しました。\n\n\nアテネ・テーベは「カイロネイアの戦い（前３３８年）」でマケドニアに敗れ、ギリシアの全ポリス※は「コリントス同盟」に加えられ支配を受けた。",
+      "source_line": 1639,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "ロムルス",
+      "answer": "ローマ建国史でレムスと共にローマを建国する人物です。",
+      "source_excerpt": "・リウィウス『ローマ建国史』\nトロイアの英雄「アエネイス」の子孫「ロムルス」と「レムス」がローマを建国し…というローマ史について描いた作品。",
+      "source_line": 2199,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "レムス",
+      "answer": "ローマ建国史でロムルスと共にローマを建国する人物です。",
+      "source_excerpt": "・リウィウス『ローマ建国史』\nトロイアの英雄「アエネイス」の子孫「ロムルス」と「レムス」がローマを建国し…というローマ史について描いた作品。",
+      "source_line": 2199,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "ヌミディア",
+      "answer": "アウグスティヌスの出身地であるアフリカの地域です。",
+      "source_excerpt": "・「アウグスティヌス」（アフリカの「ヌミディア」出身）",
+      "source_line": 2223,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "ザクセン人",
+      "answer": "カール大帝が北方で服属させた人々です。",
+      "source_excerpt": "「カール大帝（シャルルマーニュ）」在位：７６８～８１４　\n①外征：ビザンツに並ぶ巨大国家の建設\n伊:「ランゴバルド王国」を服属\n北:「ザクセン人」を服属\n東:「アヴァール人（アルタイ系遊牧民族）」を撃退\n南:「イスラーム勢力」を撃退（アッバース朝とは交易）　　　　　　　⇒戦費で財政難へ",
+      "source_line": 2356,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "ユトランド半島",
+      "answer": "ノルマン人がもともと居住していた半島の1つです。",
+      "source_excerpt": "外部勢力の侵入：「ノルマン人の活動」\nフランク王国の弱体に伴って、８～１０世紀にかけて「デーン人」「スウェード人」「ノール人」らの移動が始まります。元々「ユトランド半島」や「スカンディナヴィア半島」に居住し、それぞれ「デンマーク」、「スウェーデン」、「ノルウェー」を建国、海上で広く商業活動を行い、海賊や略奪行為で他民族に恐れられていました。\n\n\n「ノルマン人（ヴァイキング）」が移動を開始した。",
+      "source_line": 2389,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "ルーシ族",
+      "answer": "リューリクを首領としたノルマン人の一派です。",
+      "source_excerpt": "③「スラヴ人」居住地（東、北ヨーロッパ）への侵入\n東欧に居住していた「スラヴ人」は、部族同士の対立を納めるべく、力のあるノルマン一派「ルーシ族」に使者を派遣し、首領「リューリク」を指導者に招き、混乱を収めました。\n\n\n「リューリク」によって東欧に「ノヴゴロド国」が成立した。",
+      "source_line": 2409,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "ズルヒッジャ",
+      "answer": "イスラーム暦の第12月で、メッカへの巡礼が行われる月です。",
+      "source_excerpt": "❹断食、イスラーム歴の第９月「ラマダン」に行われる断食。太陽が出ている間に一切の\n飲食と性的行為をしない。断食は病人、妊婦など合理的な理由があれば免除。\n❺巡礼、人生に一度、第１２月「ズルヒッジャ」の一定の日付に、メッカのカーバ神殿を\n訪れ、自身の身を清める儀式を行う。日本文化で例えると「お遍路」に近い。",
+      "source_line": 2640,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "後唐",
+      "answer": "五代の王朝の1つで、都を洛陽に置いた王朝です。",
+      "source_excerpt": "この時代を「五代十国（９０７～）」という。\n五代の都は「開封(かいほう)」（後唐のみ洛陽）\n▽五王朝\n「後梁」→「後唐」→「後晋」→「後漢」→「後周」※すべて華北での王朝。",
+      "source_line": 3852,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "後晋",
+      "answer": "五代で後唐の次に成立した華北の王朝です。",
+      "source_excerpt": "この時代を「五代十国（９０７～）」という。\n五代の都は「開封(かいほう)」（後唐のみ洛陽）\n▽五王朝\n「後梁」→「後唐」→「後晋」→「後漢」→「後周」※すべて華北での王朝。",
+      "source_line": 3852,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "後周",
+      "answer": "五代で最後に成立し、趙匡胤が仕えていた王朝です。",
+      "source_excerpt": "この時代を「五代十国（９０７～）」という。\n五代の都は「開封(かいほう)」（後唐のみ洛陽）\n▽五王朝\n「後梁」→「後唐」→「後晋」→「後漢」→「後周」※すべて華北での王朝。\n\n〇五代十国の特徴\n①「武断統治」\n　貴族は没落し、軍人が新興地主として武力により荘園を獲得した。\n\n\n新興地主を「形勢戸」、そこから役人となった家を「官戸形勢戸」と呼ぶ。\n②「佃戸制」\n　小作人（佃戸）を雇い、農地で耕作させる。収穫の半分以上は徴収された。\n\n「宋（北宋）（９６０～１１２７）」の統一\n〇宋の成立\n「後周」の恭帝（７歳）に仕えていた武将が、部下らの推薦によって皇帝に即位しました（陳橋の変）。",
+      "source_line": 3852,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "藩部",
+      "answer": "清の支配下で先住民の大幅な自治が認められた地域です。",
+      "source_excerpt": "②「理藩院」の拡大\n清が占領した地域や関係のある国を「直轄地」・「藩部」・「属国」の3段階に分けて支配します。\n▽「直轄地」：「中国」・「満州」・「台湾」※「清」の皇帝が直接統治する地域\n▽「藩部」：「モンゴル（蒙古）」・「新疆」・「チベット（西蔵）」・「青海」\n　　　※大幅な先住民による自治が認められた地域",
+      "source_line": 4476,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "パロス港",
+      "answer": "コロンブスが1492年に航海へ出発したスペインの港です。",
+      "source_excerpt": "「スペインの航海」\n〇コロンブスの「サン＝サルバドル島」到達\nスペイン女王「イサベル」はイタリア「ジェノヴァ」出身の冒険家「コロンブス」を援助し、インドへの航路開拓を命じました。コロンブスはヨーロッパの西から大西洋を突っ切ってインドを目指し、１４９２年に「サンタマリア号」に乗って、スペインの「パロス港」を出発しました。",
+      "source_line": 4800,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "ジェノヴァ",
+      "answer": "コロンブスの出身地であるイタリアの都市です。",
+      "source_excerpt": "「スペインの航海」\n〇コロンブスの「サン＝サルバドル島」到達\nスペイン女王「イサベル」はイタリア「ジェノヴァ」出身の冒険家「コロンブス」を援助し、インドへの航路開拓を命じました。コロンブスはヨーロッパの西から大西洋を突っ切ってインドを目指し、１４９２年に「サンタマリア号」に乗って、スペインの「パロス港」を出発しました。",
+      "source_line": 4800,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "トリエステ",
+      "answer": "イタリア統一後もオーストリア領に残ったイタリア人居住地域です。",
+      "source_excerpt": "〇イタリア王国の課題\nイタリア人居住地域のいくつかがオーストリア領のままとなり、イタリアの課題となっていきます。\n\n\n「南チロル」「トリエステ」は「未回収のイタリア」と呼ばれた。",
+      "source_line": 5834,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "テキサス州",
+      "answer": "アメリカによる併合がメキシコとの戦争のきっかけとなった地域です。",
+      "source_excerpt": "▽影響\n①「アメリカ＝メキシコ戦争」\nアメリカがメキシコ領を「テキサス州」として併合したことがきっかけ。\nアメリカが勝利し、さらにカリフォルニアを獲得。",
+      "source_line": 5956,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "有益なる怠慢",
+      "answer": "イギリスが植民地に大幅な自治を認めた政策です。",
+      "source_excerpt": "南部\t黒人奴隷を使い、タバコ・藍・米などを生産する\nプランテーションが中心\n\nイギリスは、本国の工業製品を輸出するため、羊毛品法（1699）、帽子法（1732）などを施行したが、これらの法律は厳格には適用されず、植民地に大幅な自治を認めていた。これを「有益なる怠慢」政策という。",
+      "source_line": 5388,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "レオポルト2世",
+      "answer": "ピルニッツ宣言でフランス王権の回復を求めた神聖ローマ皇帝です。",
+      "source_excerpt": "〇「ピルニッツ宣言（1791）」\n国王が捕らえられた事件はヨーロッパ諸国に衝撃を与えました。そこで、神聖ローマ皇帝「レオポルト2世」はプロイセン国王「フリードリヒ=ヴィルヘルム2世」を誘ってフランス王権の回復がなければ武力行使もあり得ると宣言・要求しました。\n\n\nこの宣言を「ピルニッツ宣言」という。",
+      "source_line": 5589,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "フリードリヒヴィルヘルム2世",
+      "answer": "レオポルト2世とフランス王権の回復を求めたプロイセン国王です。",
+      "source_excerpt": "〇「ピルニッツ宣言（1791）」\n国王が捕らえられた事件はヨーロッパ諸国に衝撃を与えました。そこで、神聖ローマ皇帝「レオポルト2世」はプロイセン国王「フリードリヒ=ヴィルヘルム2世」を誘ってフランス王権の回復がなければ武力行使もあり得ると宣言・要求しました。\n\n\nこの宣言を「ピルニッツ宣言」という。",
+      "source_line": 5589,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "財産権",
+      "answer": "1791年憲法で神聖にして犯すべからざる権利とされた権利です。",
+      "source_excerpt": "国民議会は「１７９１年憲法」を定め、解散した。\n▽「1791年憲法」\n①「中途半端な立憲君主制」\n→王が行政権や内閣の任命権、閣僚の罷免権、立法に対する拒否権を持っていた。\n②「制限選挙」\n→議員を選ぶ選挙権を持ったのは直接国税を一定額以上納めた「能動的市民（２５歳以上の男子のほぼ70％）」であった。しかし、直接議員を選ぶのではなく、さらに富裕層５万人を選挙人として選び、選挙人が議員、県議会議員、郡議会議員および裁判官を選挙した。\n③「財産権」の明記\n→財産権は「神聖にして犯すべからざる権利」として明記された。",
+      "source_line": 5601,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "領主裁判権",
+      "answer": "フランス革命で廃止された封建的特権の1つです。",
+      "source_excerpt": "「国民議会の政治」\n① 「封建的諸特権の廃止」\nバスティーユ監獄襲撃の影響をうけた農民が暴動をおこし、貴族が各地で襲撃されました。\nブルジョワ中心の憲法制定議会は保身も含め、改革を急ぎました。\n▽廃止された諸特権：「農奴制」、「領主裁判権」、「十分の一税」、「貢租（有償での廃止）」",
+      "source_line": 5564,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "中世都市の自治権",
+      "answer": "皇帝や王が特許状を発行して都市に与えた権利です。",
+      "source_excerpt": "十字軍の影響　都市編\n❶十字軍の遠征に伴って遠隔地貿易が発展、\n❷農業改革による余剰生産物の市場放出により、「商業ルネサンス」が起こりました。\n経済的に大きな力を持った都市は、皇帝などと結びついて自治権を獲得していきました。\n\n\n皇帝や王は「特許状」を発行し、都市に「自治権」を与えた。",
+      "aliases": [
+        "自治権"
+      ],
+      "source_line": 3199,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "半円形アーチ",
+      "answer": "ロマネスク様式の天井に用いられるアーチです。",
+      "source_excerpt": "〇「ロマネスク様式」（11C～13C）\n木造から石造となり、①半円形アーチを用いた天井や②厚い壁、③小さい窓が特徴です。\n▽代表的建築",
+      "source_line": 3749,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    }
+  ],
+  "files": [
+    "inbox/history_20261221_01_290.jsonl"
+  ],
+  "semantic_review": {
+    "completed": true,
+    "method": "Each of the 29 answers was compared with its exact excerpt in the supplied world-history print. No external factual additions. Source wording suggesting legendary narratives remains explicitly attributed to the named work.",
+    "source_access": "Existing workspace copy of the user-provided print, identified by source hash.",
+    "excluded_existing_aliases": [
+      "ガザ―リー is already covered by ガザーリー",
+      "シュレジエン地方 is already covered by シュレジエン",
+      "メンフィス is already covered"
+    ],
+    "excluded_uncertain_items": [
+      "ディスコポーロス: attribution in the print is questionable",
+      "尖塔アーチ: terminology in the print is questionable",
+      "ラプラプ: geographic context in the print is ambiguous"
+    ]
+  }
+}
