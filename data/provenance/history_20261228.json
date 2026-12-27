@@ -282,7 +282,7 @@
   ],
   "semantic_review": {
     "completed": true,
-    "method": "Each of the 29 answers was compared with its exact excerpt in the supplied world-history print. Only the supported portions of each excerpt enter answers; surrounding statements are not automatically endorsed. No external factual additions. Source wording suggesting legendary narratives remains explicitly attributed to the named work.",
+    "method": "Each of the 29 answers was compared with its exact excerpt in the supplied world-history print. Only supported portions of each excerpt enter answers; surrounding statements are not automatically endorsed. Mythological content is explicitly described as myth. No external factual additions.",
     "source_access": "Existing workspace copy of the user-provided print, identified by source hash.",
     "excluded_existing_aliases": [
       "石柱碑 is already covered",

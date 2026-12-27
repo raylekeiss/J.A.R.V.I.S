@@ -1,0 +1,265 @@
+{
+  "date": "2026-12-28",
+  "topics": [
+    "戒律主義",
+    "ユダヤ人の離散",
+    "アッシュル",
+    "ミノタウロス",
+    "パーンディヤ朝",
+    "磨崖碑",
+    "ハノイ",
+    "タミル人",
+    "タミル語",
+    "ヴィシュヌ",
+    "渭水",
+    "楚の荘王",
+    "越王勾践",
+    "呉王夫差",
+    "呉王闔閭",
+    "秦の穆公",
+    "宋の襄公",
+    "交利",
+    "信賞必罰",
+    "関羽",
+    "張飛",
+    "諸葛孔明",
+    "晋の恵帝",
+    "雑徭",
+    "吏部",
+    "第2バチカン公会議",
+    "クチャ",
+    "禅宗",
+    "中国の浄土宗"
+  ],
+  "source_sha256": "502f0699124f40e7c5e73275dd017968d4299fae7469bc410d28f660edef8fd3",
+  "source_review": {
+    "completed": true,
+    "method": "Each of the 29 answers was compared with its exact excerpt in the supplied world-history print. Only supported portions of each excerpt enter answers; surrounding statements are not automatically endorsed. Mythological content is explicitly described as myth. No external factual additions.",
+    "source_access": "Existing workspace copy of the user-provided print, identified by source hash.",
+    "excluded_existing_aliases": [
+      "石柱碑 is already covered",
+      "アーンドラ朝 is already covered by サータヴァーハナ朝",
+      "丁男 is already covered"
+    ],
+    "excluded_uncertain_items": [
+      "師升 and the gold seal: chronology and recipient are conflated in the print; excluded",
+      "東匈奴 and the equation of 北匈奴 with フン族: uncertain statements; excluded",
+      "漢中 near the Zhou capital: questionable geographic statement; excluded",
+      "ゼロ derived from 空: causal claim in the print is uncertain; excluded"
+    ]
+  },
+  "new_topic_count": 29,
+  "new_pairs": 290,
+  "derived_rehearsal_pairs": 173,
+  "canonical_replay_pairs": 1036,
+  "tests_passed": 34,
+  "workflow_url": "https://github.com/raylekeiss/J.A.R.V.I.S/actions/runs/52186805909",
+  "total_training_rows": 18593,
+  "accepted": true,
+  "candidate_recipes_tried": 1,
+  "attempts": [
+    {
+      "steps": 3000,
+      "learning_rate": 0.0001,
+      "accepted": true,
+      "before": {
+        "daily_retention": {
+          "count": 12,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "dates_retention": {
+          "count": 8,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "history_retention": {
+          "count": 20,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "new_training_probe": {
+          "count": 20,
+          "exact": 0.0,
+          "digits_correct": 0.85,
+          "format_ok": 0.75,
+          "similarity": 0.18257412117355828
+        },
+        "previous_batch_retention_20261123": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261130": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261207": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261214": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261221": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "recent_history_retention": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "unseen_wording": {
+          "count": 41,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        }
+      },
+      "after": {
+        "daily_retention": {
+          "count": 12,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "dates_retention": {
+          "count": 8,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "history_retention": {
+          "count": 20,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "new_training_probe": {
+          "count": 20,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261123": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261130": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261207": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261214": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "previous_batch_retention_20261221": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "recent_history_retention": {
+          "count": 29,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        },
+        "unseen_wording": {
+          "count": 41,
+          "exact": 1.0,
+          "digits_correct": 1.0,
+          "format_ok": 1.0,
+          "similarity": 1.0
+        }
+      }
+    }
+  ],
+  "baseline_sha256": "643020da689719f2c676d2434489b7ff688023c15d858dfb74e2b8179c18066b",
+  "candidate_sha256": "b0ebf5eefe5fbd272b87ac1843005f8f79755c42e736db11827a2bf6925d177f",
+  "evaluation_sha256": "dc76a33fbb5720b40bd2581a1232b618bdc4d8fa2325e94cfac3884954a3a30a",
+  "all_new_training_examples_before": {
+    "all_290_training_examples": {
+      "count": 290,
+      "exact": 0.0,
+      "digits_correct": 0.7379310344827587,
+      "format_ok": 0.7206896551724138,
+      "similarity": 0.17151069859369208
+    }
+  },
+  "all_new_training_examples_after": {
+    "all_290_training_examples": {
+      "count": 290,
+      "exact": 1.0,
+      "digits_correct": 1.0,
+      "format_ok": 1.0,
+      "similarity": 1.0
+    }
+  },
+  "published_commit": "e9e8bcbe7244c21bfbbb519467bc2627ebcf6895",
+  "published_model_version": "20261227232454",
+  "public_binary_verified": true,
+  "public_model_binary_sha256": "f285a7de0e3ee311fd2f028c4b0daa25484bc3ea799f4ac9353c732af0a1dd4f",
+  "limitations": "Training-example matches measure recall, not unknown-knowledge accuracy. Qwen trial weights were not trained.",
+  "quality_gate_rechecked": true,
+  "public_before": {
+    "public_before_version": "20261220233558",
+    "metadata_matches_baseline": true,
+    "binary_matches_baseline": true
+  },
+  "format_audit": {
+    "rows": 290,
+    "groups_of_ten": 29,
+    "question_max_chars": 18,
+    "answer_max_chars": 31,
+    "same_answer_in_each_group": true,
+    "prepare_batch_passed": true
+  }
+}
