@@ -5,18 +5,18 @@
   "mode": "incremental",
   "steps": 3000,
   "learning_rate": 0.0001,
-  "elapsed_seconds": 668.02,
+  "elapsed_seconds": 500.48,
   "retention_distillation": true,
   "retention_weight": 3.0,
-  "rehearsal_pairs": 174,
+  "rehearsal_pairs": 173,
   "conversation_replay_pairs": 864,
-  "canonical_replay_pairs": 1007,
+  "canonical_replay_pairs": 1036,
   "new_pairs": 290,
-  "merged_pairs": 18130,
-  "baseline_sha256": "91ba588b2661e297d09884cf0e843ccaf41a9f7ad6b6778f01f8578dec344d3c",
-  "evaluation_sha256": "36543224ef4ad557d94d34d1738724696e9fe6f5fb9fbf1461e56b9d1661b205",
+  "merged_pairs": 18593,
+  "baseline_sha256": "643020da689719f2c676d2434489b7ff688023c15d858dfb74e2b8179c18066b",
+  "evaluation_sha256": "dc76a33fbb5720b40bd2581a1232b618bdc4d8fa2325e94cfac3884954a3a30a",
   "inputs": {
-    "inbox/history_20261221_01_290.jsonl": "030d22748c399a0e217821cc5b125b8c897221a66a0a13ef8e99987ca435a8ea"
+    "inbox/history_20261228_01_290.jsonl": "70105370b0de5e5f07cf93222782a2b631798b22f467722c5a93df34dd82d70e"
   },
   "before": {
     "groups": {
@@ -44,9 +44,9 @@
       "new_training_probe": {
         "count": 20,
         "exact": 0.0,
-        "digits_correct": 0.7,
-        "format_ok": 0.85,
-        "similarity": 0.23332911399690204
+        "digits_correct": 0.85,
+        "format_ok": 0.75,
+        "similarity": 0.18257412117355828
       },
       "previous_batch_retention_20261123": {
         "count": 29,
@@ -70,6 +70,13 @@
         "similarity": 1.0
       },
       "previous_batch_retention_20261214": {
+        "count": 29,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
+      "previous_batch_retention_20261221": {
         "count": 29,
         "exact": 1.0,
         "digits_correct": 1.0,
@@ -2353,178 +2360,438 @@
         "similarity": 1.0
       },
       {
-        "user": "アメンラーとは",
-        "assistant": "アメンと太陽神ラーが結合したエジプトの神です。",
-        "group": "new_training_probe",
-        "actual": "ムハンマドが受けた啓示をまとめたイスラーム教の聖地です。",
-        "exact": false,
+        "user": "バベルの塔とは",
+        "assistant": "旧約聖書に登場し、ジッグラトが起源ともされる塔です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "旧約聖書に登場し、ジッグラトが起源ともされる塔です。",
+        "exact": true,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.3137254901960784
-      },
-      {
-        "user": "ザクセン人とは",
-        "assistant": "カール大帝が北方で服属させた人々です。",
-        "group": "new_training_probe",
-        "actual": "イスラーム世界で知られるというーカス大食料を得た場です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.2553191489361702
-      },
-      {
-        "user": "ジェノヴァとは",
-        "assistant": "コロンブスの出身地であるイタリアの都市です。",
-        "group": "new_training_probe",
-        "actual": "アイタリアの時代に曲統一で皇帝を支持したイギリスの王です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.3137254901960784
-      },
-      {
-        "user": "テキサス州とは",
-        "assistant": "アメリカによる併合がメキシコとの戦争のきっかけとなった地域です。",
-        "group": "new_training_probe",
-        "actual": "ローティには流じたの団でするの政治を行った文書物です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.2711864406779661
-      },
-      {
-        "user": "トリエステとは",
-        "assistant": "イタリア統一後もオーストリア領に残ったイタリア人居住地域です。",
-        "group": "new_training_probe",
-        "actual": "ルトンの著作で発見された猿人結穀です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.24
+        "similarity": 1.0
       },
       {
         "user": "バビロン第一王朝とは",
         "assistant": "アムル人が建国し、バビロンを都とした王朝です。",
-        "group": "new_training_probe",
-        "actual": "ロイセポラン島に進出したキリスト教の学者です。",
-        "exact": false,
+        "group": "previous_batch_retention_20261221",
+        "actual": "アムル人が建国し、バビロンを都とした王朝です。",
+        "exact": true,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.30434782608695654
+        "similarity": 1.0
       },
       {
-        "user": "バベルの塔とは",
-        "assistant": "旧約聖書に登場し、ジッグラトが起源ともされる塔です。",
-        "group": "new_training_probe",
-        "actual": "現在の北ピメンの理や起きマドランツのあるランスランスク王です。",
-        "exact": false,
+        "user": "アメンラーとは",
+        "assistant": "アメンと太陽神ラーが結合したエジプトの神です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "アメンと太陽神ラーが結合したエジプトの神です。",
+        "exact": true,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.17543859649122806
-      },
-      {
-        "user": "フリードリヒヴィルヘルム2世とは",
-        "assistant": "レオポルト2世とフランス王権の回復を求めたプロイセン国王です。",
-        "group": "new_training_probe",
-        "actual": "都です。少を伴外周に都市です。",
-        "exact": false,
-        "digits_correct": false,
-        "format_ok": false,
-        "similarity": 0.13043478260869565
-      },
-      {
-        "user": "マケドニア王国とは",
-        "assistant": "フィリッポス2世の時代にギリシア諸ポリスを攻撃した王国です。",
-        "group": "new_training_probe",
-        "actual": "カールティツィリックを都を都に結成した王国です。",
-        "exact": false,
-        "digits_correct": false,
-        "format_ok": true,
-        "similarity": 0.4074074074074074
-      },
-      {
-        "user": "ユトランド半島とは",
-        "assistant": "ノルマン人がもともと居住していた半島の1つです。",
-        "group": "new_training_probe",
-        "actual": "アレ街道の代を集区成しとし代表し代表する東中心です。",
-        "exact": false,
-        "digits_correct": false,
-        "format_ok": true,
-        "similarity": 0.16
-      },
-      {
-        "user": "ラウレイオン銀山とは",
-        "assistant": "ペイシストラトスが開発した銀山です。",
-        "group": "new_training_probe",
-        "actual": "ガルスの交易やア条の歴史時代です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.22857142857142856
-      },
-      {
-        "user": "レオポルト2世とは",
-        "assistant": "ピルニッツ宣言でフランス王権の回復を求めた神聖ローマ皇帝です。",
-        "group": "new_training_probe",
-        "actual": "189年にプロイセンの徽1世が普仏が普仏国民に関わったわった会です。",
-        "exact": false,
-        "digits_correct": false,
-        "format_ok": true,
-        "similarity": 0.12307692307692308
-      },
-      {
-        "user": "レムスとは",
-        "assistant": "ローマ建国史でロムルスと共にローマを建国する人物です。",
-        "group": "new_training_probe",
-        "actual": "カール大帝に住し、住し主義を私もった六馬の影響し整える機関です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.2711864406779661
-      },
-      {
-        "user": "中世都市の自治権とは",
-        "assistant": "皇帝や王が特許状を発行して都市に与えた権利です。",
-        "group": "new_training_probe",
-        "actual": "アレクサンドロス朝の滅亡された勢力です。",
-        "exact": false,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 0.18181818181818182
+        "similarity": 1.0
       },
       {
         "user": "十進法とは",
         "assistant": "古代エジプトで用いられた数の表し方です。",
-        "group": "new_training_probe",
-        "actual": "宋で金を攻めた人物です。",
-        "exact": false,
+        "group": "previous_batch_retention_20261221",
+        "actual": "古代エジプトで用いられた数の表し方です。",
+        "exact": true,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.3125
+        "similarity": 1.0
       },
       {
-        "user": "後周とは",
-        "assistant": "五代で最後に成立し、趙匡胤が仕えていた王朝です。",
-        "group": "new_training_probe",
-        "actual": "中国の論らがそれ北宋です。",
-        "exact": false,
+        "user": "ラウレイオン銀山とは",
+        "assistant": "ペイシストラトスが開発した銀山です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "ペイシストラトスが開発した銀山です。",
+        "exact": true,
         "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.21621621621621623
+        "similarity": 1.0
+      },
+      {
+        "user": "ミレトスとは",
+        "assistant": "ペルシアに併合され、他のポリスと協力して戦ったギリシア人の植民市です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "ペルシアに併合され、他のポリスと協力して戦ったギリシア人の植民市です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "マケドニア王国とは",
+        "assistant": "フィリッポス2世の時代にギリシア諸ポリスを攻撃した王国です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "フィリッポス2世の時代にギリシア諸ポリスを攻撃した王国です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ロムルスとは",
+        "assistant": "ローマ建国史でレムスと共にローマを建国する人物です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "ローマ建国史でレムスと共にローマを建国する人物です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "レムスとは",
+        "assistant": "ローマ建国史でロムルスと共にローマを建国する人物です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "ローマ建国史でロムルスと共にローマを建国する人物です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ヌミディアとは",
+        "assistant": "アウグスティヌスの出身地であるアフリカの地域です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "アウグスティヌスの出身地であるアフリカの地域です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ザクセン人とは",
+        "assistant": "カール大帝が北方で服属させた人々です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "カール大帝が北方で服属させた人々です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ユトランド半島とは",
+        "assistant": "ノルマン人がもともと居住していた半島の1つです。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "ノルマン人がもともと居住していた半島の1つです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ルーシ族とは",
+        "assistant": "リューリクを首領としたノルマン人の一派です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "リューリクを首領としたノルマン人の一派です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ズルヒッジャとは",
+        "assistant": "イスラーム暦の第12月で、メッカへの巡礼が行われる月です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "イスラーム暦の第12月で、メッカへの巡礼が行われる月です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
       },
       {
         "user": "後唐とは",
         "assistant": "五代の王朝の1つで、都を洛陽に置いた王朝です。",
-        "group": "new_training_probe",
-        "actual": "960年に即位して北宋を建てた人物です。",
-        "exact": false,
-        "digits_correct": false,
+        "group": "previous_batch_retention_20261221",
+        "actual": "五代の王朝の1つで、都を洛陽に置いた王朝です。",
+        "exact": true,
+        "digits_correct": true,
         "format_ok": true,
-        "similarity": 0.23255813953488372
+        "similarity": 1.0
+      },
+      {
+        "user": "後晋とは",
+        "assistant": "五代で後唐の次に成立した華北の王朝です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "五代で後唐の次に成立した華北の王朝です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "後周とは",
+        "assistant": "五代で最後に成立し、趙匡胤が仕えていた王朝です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "五代で最後に成立し、趙匡胤が仕えていた王朝です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "藩部とは",
+        "assistant": "清の支配下で先住民の大幅な自治が認められた地域です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "清の支配下で先住民の大幅な自治が認められた地域です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "パロス港とは",
+        "assistant": "コロンブスが1492年に航海へ出発したスペインの港です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "コロンブスが1492年に航海へ出発したスペインの港です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ジェノヴァとは",
+        "assistant": "コロンブスの出身地であるイタリアの都市です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "コロンブスの出身地であるイタリアの都市です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "トリエステとは",
+        "assistant": "イタリア統一後もオーストリア領に残ったイタリア人居住地域です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "イタリア統一後もオーストリア領に残ったイタリア人居住地域です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "テキサス州とは",
+        "assistant": "アメリカによる併合がメキシコとの戦争のきっかけとなった地域です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "アメリカによる併合がメキシコとの戦争のきっかけとなった地域です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
       },
       {
         "user": "有益なる怠慢とは",
         "assistant": "イギリスが植民地に大幅な自治を認めた政策です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "イギリスが植民地に大幅な自治を認めた政策です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "レオポルト2世とは",
+        "assistant": "ピルニッツ宣言でフランス王権の回復を求めた神聖ローマ皇帝です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "ピルニッツ宣言でフランス王権の回復を求めた神聖ローマ皇帝です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "フリードリヒヴィルヘルム2世とは",
+        "assistant": "レオポルト2世とフランス王権の回復を求めたプロイセン国王です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "レオポルト2世とフランス王権の回復を求めたプロイセン国王です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "財産権とは",
+        "assistant": "1791年憲法で神聖にして犯すべからざる権利とされた権利です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "1791年憲法で神聖にして犯すべからざる権利とされた権利です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "領主裁判権とは",
+        "assistant": "フランス革命で廃止された封建的特権の1つです。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "フランス革命で廃止された封建的特権の1つです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "中世都市の自治権とは",
+        "assistant": "皇帝や王が特許状を発行して都市に与えた権利です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "皇帝や王が特許状を発行して都市に与えた権利です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "半円形アーチとは",
+        "assistant": "ロマネスク様式の天井に用いられるアーチです。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "ロマネスク様式の天井に用いられるアーチです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "アッシュルとは",
+        "assistant": "アッシリア人が初期に都とした北メソポタミアの都市です。",
+        "group": "new_training_probe",
+        "actual": "サビーマン朝の都で皇帝によって有力者です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.20833333333333334
+      },
+      {
+        "user": "クチャとは",
+        "assistant": "唐の安西都護府の拠点となった西域の都市です。",
+        "group": "new_training_probe",
+        "actual": "ヴァルナ制度の中で武士や王侯貴族にあたる身分です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.2127659574468085
+      },
+      {
+        "user": "タミル人とは",
+        "assistant": "チョーラ朝を築いたドラヴィダ系の人々です。",
+        "group": "new_training_probe",
+        "actual": "洛邑に都を移した後の周です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.34285714285714286
+      },
+      {
+        "user": "ハノイとは",
+        "assistant": "唐の安南都護府の拠点となったベトナムの都市です。",
+        "group": "new_training_probe",
+        "actual": "ヴァレーナ制度で澄絵から徴を描いた中です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.17777777777777778
+      },
+      {
+        "user": "パーンディヤ朝とは",
+        "assistant": "アショーカ王の平定を受けなかった南インドの王朝です。",
+        "group": "new_training_probe",
+        "actual": "モンティーニョンの絵画作品です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.23809523809523808
+      },
+      {
+        "user": "ミノタウロスとは",
+        "assistant": "クレタの迷宮にいたとされる神話上の怪物です。",
+        "group": "new_training_probe",
+        "actual": "教皇とアッバース朝の都を建てた王です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.24390243902439024
+      },
+      {
+        "user": "ヴィシュヌとは",
+        "assistant": "ヒンドゥー教で信仰される神の1つです。",
+        "group": "new_training_probe",
+        "actual": "ファル川布団なり出来信判した兵制を進めた人物です。",
+        "exact": false,
+        "digits_correct": false,
+        "format_ok": true,
+        "similarity": 0.18181818181818182
+      },
+      {
+        "user": "中国の浄土宗とは",
+        "assistant": "阿弥陀浄土信仰を説き、唐代に大成した仏教の一派です。",
+        "group": "new_training_probe",
+        "actual": "刀の中世界東器の結望書省学者です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.18604651162790697
+      },
+      {
+        "user": "交利とは",
+        "assistant": "墨家が説いた相互の助け合いです。",
+        "group": "new_training_probe",
+        "actual": "北宋で皇が後に課された後の川です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.36363636363636365
+      },
+      {
+        "user": "吏部とは",
+        "assistant": "唐の尚書省に属する六部の1つです。",
+        "group": "new_training_probe",
+        "actual": "唐の六部のうち軍事を担当する役所です。",
+        "exact": false,
+        "digits_correct": false,
+        "format_ok": true,
+        "similarity": 0.4444444444444444
+      },
+      {
+        "user": "呉王夫差とは",
+        "assistant": "春秋時代に活躍した呉の王の1人です。",
+        "group": "new_training_probe",
+        "actual": "唐の主義を利で知られる女行です。",
+        "exact": false,
+        "digits_correct": false,
+        "format_ok": true,
+        "similarity": 0.23529411764705882
+      },
+      {
+        "user": "戒律主義とは",
+        "assistant": "十戒などの戒律を厳守し、常に神に感謝すべきだという考え方です。",
+        "group": "new_training_probe",
+        "actual": "人間の集堅がサファヴィー朝に経済学者論じたシーアの政治です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.16393442622950818
+      },
+      {
+        "user": "晋の恵帝とは",
+        "assistant": "即位後に諸王が反乱を起こした晋の皇帝です。",
+        "group": "new_training_probe",
+        "actual": "魏晋の時代に造営者に造営された北京郊外の離宮です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.21739130434782608
+      },
+      {
+        "user": "楚の荘王とは",
+        "assistant": "春秋時代に活躍した楚の有力な諸侯です。",
+        "group": "new_training_probe",
+        "actual": "地方遠征を実堅にようとしてもにある騎士や回り替えら止めにも兵制度です。",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 0.18518518518518517
+      },
+      {
+        "user": "磨崖碑とは",
+        "assistant": "アショーカ王が仏法を崖に刻ませた碑文です。",
         "group": "new_training_probe",
         "actual": "",
         "exact": false,
@@ -2533,24 +2800,54 @@
         "similarity": 0.0
       },
       {
-        "user": "藩部とは",
-        "assistant": "清の支配下で先住民の大幅な自治が認められた地域です。",
+        "user": "禅宗とは",
+        "assistant": "坐禅による修行を説く仏教の一派です。",
         "group": "new_training_probe",
-        "actual": "唐の三省のうちがうち手刑したもいです。呉三省の蜀の人ですね。",
+        "actual": "唯主義を確自作する地域です。",
         "exact": false,
         "digits_correct": true,
-        "format_ok": false,
+        "format_ok": true,
         "similarity": 0.25
       },
       {
-        "user": "領主裁判権とは",
-        "assistant": "フランス革命で廃止された封建的特権の1つです。",
+        "user": "秦の穆公とは",
+        "assistant": "春秋時代に活躍した秦の有力な諸侯です。",
         "group": "new_training_probe",
-        "actual": "イギリスで皇や礼軍に捕らえた科学者です。",
+        "actual": "",
         "exact": false,
-        "digits_correct": false,
-        "format_ok": true,
-        "similarity": 0.27906976744186046
+        "digits_correct": true,
+        "format_ok": false,
+        "similarity": 0.0
+      },
+      {
+        "user": "諸葛孔明とは",
+        "assistant": "劉備を補佐し、蜀の強大化を支えた宰相です。",
+        "group": "new_training_probe",
+        "actual": "",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": false,
+        "similarity": 0.0
+      },
+      {
+        "user": "越王勾践とは",
+        "assistant": "春秋時代に呉と争った越の王です。",
+        "group": "new_training_probe",
+        "actual": "",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": false,
+        "similarity": 0.0
+      },
+      {
+        "user": "雑徭とは",
+        "assistant": "租庸調などと共に課された、地方で働く義務です。",
+        "group": "new_training_probe",
+        "actual": "",
+        "exact": false,
+        "digits_correct": true,
+        "format_ok": false,
+        "similarity": 0.0
       }
     ]
   },
@@ -2612,6 +2909,13 @@
         "format_ok": 1.0,
         "similarity": 1.0
       },
+      "previous_batch_retention_20261221": {
+        "count": 29,
+        "exact": 1.0,
+        "digits_correct": 1.0,
+        "format_ok": 1.0,
+        "similarity": 1.0
+      },
       "recent_history_retention": {
         "count": 29,
         "exact": 1.0,
@@ -4889,50 +5193,10 @@
         "similarity": 1.0
       },
       {
-        "user": "アメンラーとは",
-        "assistant": "アメンと太陽神ラーが結合したエジプトの神です。",
-        "group": "new_training_probe",
-        "actual": "アメンと太陽神ラーが結合したエジプトの神です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "ザクセン人とは",
-        "assistant": "カール大帝が北方で服属させた人々です。",
-        "group": "new_training_probe",
-        "actual": "カール大帝が北方で服属させた人々です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "ジェノヴァとは",
-        "assistant": "コロンブスの出身地であるイタリアの都市です。",
-        "group": "new_training_probe",
-        "actual": "コロンブスの出身地であるイタリアの都市です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "テキサス州とは",
-        "assistant": "アメリカによる併合がメキシコとの戦争のきっかけとなった地域です。",
-        "group": "new_training_probe",
-        "actual": "アメリカによる併合がメキシコとの戦争のきっかけとなった地域です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "トリエステとは",
-        "assistant": "イタリア統一後もオーストリア領に残ったイタリア人居住地域です。",
-        "group": "new_training_probe",
-        "actual": "イタリア統一後もオーストリア領に残ったイタリア人居住地域です。",
+        "user": "バベルの塔とは",
+        "assistant": "旧約聖書に登場し、ジッグラトが起源ともされる塔です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "旧約聖書に登場し、ジッグラトが起源ともされる塔です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
@@ -4941,7 +5205,7 @@
       {
         "user": "バビロン第一王朝とは",
         "assistant": "アムル人が建国し、バビロンを都とした王朝です。",
-        "group": "new_training_probe",
+        "group": "previous_batch_retention_20261221",
         "actual": "アムル人が建国し、バビロンを都とした王朝です。",
         "exact": true,
         "digits_correct": true,
@@ -4949,80 +5213,10 @@
         "similarity": 1.0
       },
       {
-        "user": "バベルの塔とは",
-        "assistant": "旧約聖書に登場し、ジッグラトが起源ともされる塔です。",
-        "group": "new_training_probe",
-        "actual": "旧約聖書に登場し、ジッグラトが起源ともされる塔です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "フリードリヒヴィルヘルム2世とは",
-        "assistant": "レオポルト2世とフランス王権の回復を求めたプロイセン国王です。",
-        "group": "new_training_probe",
-        "actual": "レオポルト2世とフランス王権の回復を求めたプロイセン国王です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "マケドニア王国とは",
-        "assistant": "フィリッポス2世の時代にギリシア諸ポリスを攻撃した王国です。",
-        "group": "new_training_probe",
-        "actual": "フィリッポス2世の時代にギリシア諸ポリスを攻撃した王国です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "ユトランド半島とは",
-        "assistant": "ノルマン人がもともと居住していた半島の1つです。",
-        "group": "new_training_probe",
-        "actual": "ノルマン人がもともと居住していた半島の1つです。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "ラウレイオン銀山とは",
-        "assistant": "ペイシストラトスが開発した銀山です。",
-        "group": "new_training_probe",
-        "actual": "ペイシストラトスが開発した銀山です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "レオポルト2世とは",
-        "assistant": "ピルニッツ宣言でフランス王権の回復を求めた神聖ローマ皇帝です。",
-        "group": "new_training_probe",
-        "actual": "ピルニッツ宣言でフランス王権の回復を求めた神聖ローマ皇帝です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "レムスとは",
-        "assistant": "ローマ建国史でロムルスと共にローマを建国する人物です。",
-        "group": "new_training_probe",
-        "actual": "ローマ建国史でロムルスと共にローマを建国する人物です。",
-        "exact": true,
-        "digits_correct": true,
-        "format_ok": true,
-        "similarity": 1.0
-      },
-      {
-        "user": "中世都市の自治権とは",
-        "assistant": "皇帝や王が特許状を発行して都市に与えた権利です。",
-        "group": "new_training_probe",
-        "actual": "皇帝や王が特許状を発行して都市に与えた権利です。",
+        "user": "アメンラーとは",
+        "assistant": "アメンと太陽神ラーが結合したエジプトの神です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "アメンと太陽神ラーが結合したエジプトの神です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
@@ -5031,7 +5225,7 @@
       {
         "user": "十進法とは",
         "assistant": "古代エジプトで用いられた数の表し方です。",
-        "group": "new_training_probe",
+        "group": "previous_batch_retention_20261221",
         "actual": "古代エジプトで用いられた数の表し方です。",
         "exact": true,
         "digits_correct": true,
@@ -5039,10 +5233,100 @@
         "similarity": 1.0
       },
       {
-        "user": "後周とは",
-        "assistant": "五代で最後に成立し、趙匡胤が仕えていた王朝です。",
-        "group": "new_training_probe",
-        "actual": "五代で最後に成立し、趙匡胤が仕えていた王朝です。",
+        "user": "ラウレイオン銀山とは",
+        "assistant": "ペイシストラトスが開発した銀山です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "ペイシストラトスが開発した銀山です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ミレトスとは",
+        "assistant": "ペルシアに併合され、他のポリスと協力して戦ったギリシア人の植民市です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "ペルシアに併合され、他のポリスと協力して戦ったギリシア人の植民市です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "マケドニア王国とは",
+        "assistant": "フィリッポス2世の時代にギリシア諸ポリスを攻撃した王国です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "フィリッポス2世の時代にギリシア諸ポリスを攻撃した王国です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ロムルスとは",
+        "assistant": "ローマ建国史でレムスと共にローマを建国する人物です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "ローマ建国史でレムスと共にローマを建国する人物です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "レムスとは",
+        "assistant": "ローマ建国史でロムルスと共にローマを建国する人物です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "ローマ建国史でロムルスと共にローマを建国する人物です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ヌミディアとは",
+        "assistant": "アウグスティヌスの出身地であるアフリカの地域です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "アウグスティヌスの出身地であるアフリカの地域です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ザクセン人とは",
+        "assistant": "カール大帝が北方で服属させた人々です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "カール大帝が北方で服属させた人々です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ユトランド半島とは",
+        "assistant": "ノルマン人がもともと居住していた半島の1つです。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "ノルマン人がもともと居住していた半島の1つです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ルーシ族とは",
+        "assistant": "リューリクを首領としたノルマン人の一派です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "リューリクを首領としたノルマン人の一派です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ズルヒッジャとは",
+        "assistant": "イスラーム暦の第12月で、メッカへの巡礼が行われる月です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "イスラーム暦の第12月で、メッカへの巡礼が行われる月です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
@@ -5051,7 +5335,7 @@
       {
         "user": "後唐とは",
         "assistant": "五代の王朝の1つで、都を洛陽に置いた王朝です。",
-        "group": "new_training_probe",
+        "group": "previous_batch_retention_20261221",
         "actual": "五代の王朝の1つで、都を洛陽に置いた王朝です。",
         "exact": true,
         "digits_correct": true,
@@ -5059,10 +5343,20 @@
         "similarity": 1.0
       },
       {
-        "user": "有益なる怠慢とは",
-        "assistant": "イギリスが植民地に大幅な自治を認めた政策です。",
-        "group": "new_training_probe",
-        "actual": "イギリスが植民地に大幅な自治を認めた政策です。",
+        "user": "後晋とは",
+        "assistant": "五代で後唐の次に成立した華北の王朝です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "五代で後唐の次に成立した華北の王朝です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "後周とは",
+        "assistant": "五代で最後に成立し、趙匡胤が仕えていた王朝です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "五代で最後に成立し、趙匡胤が仕えていた王朝です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
@@ -5071,8 +5365,88 @@
       {
         "user": "藩部とは",
         "assistant": "清の支配下で先住民の大幅な自治が認められた地域です。",
-        "group": "new_training_probe",
+        "group": "previous_batch_retention_20261221",
         "actual": "清の支配下で先住民の大幅な自治が認められた地域です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "パロス港とは",
+        "assistant": "コロンブスが1492年に航海へ出発したスペインの港です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "コロンブスが1492年に航海へ出発したスペインの港です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ジェノヴァとは",
+        "assistant": "コロンブスの出身地であるイタリアの都市です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "コロンブスの出身地であるイタリアの都市です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "トリエステとは",
+        "assistant": "イタリア統一後もオーストリア領に残ったイタリア人居住地域です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "イタリア統一後もオーストリア領に残ったイタリア人居住地域です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "テキサス州とは",
+        "assistant": "アメリカによる併合がメキシコとの戦争のきっかけとなった地域です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "アメリカによる併合がメキシコとの戦争のきっかけとなった地域です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "有益なる怠慢とは",
+        "assistant": "イギリスが植民地に大幅な自治を認めた政策です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "イギリスが植民地に大幅な自治を認めた政策です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "レオポルト2世とは",
+        "assistant": "ピルニッツ宣言でフランス王権の回復を求めた神聖ローマ皇帝です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "ピルニッツ宣言でフランス王権の回復を求めた神聖ローマ皇帝です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "フリードリヒヴィルヘルム2世とは",
+        "assistant": "レオポルト2世とフランス王権の回復を求めたプロイセン国王です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "レオポルト2世とフランス王権の回復を求めたプロイセン国王です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "財産権とは",
+        "assistant": "1791年憲法で神聖にして犯すべからざる権利とされた権利です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "1791年憲法で神聖にして犯すべからざる権利とされた権利です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
@@ -5081,8 +5455,228 @@
       {
         "user": "領主裁判権とは",
         "assistant": "フランス革命で廃止された封建的特権の1つです。",
-        "group": "new_training_probe",
+        "group": "previous_batch_retention_20261221",
         "actual": "フランス革命で廃止された封建的特権の1つです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "中世都市の自治権とは",
+        "assistant": "皇帝や王が特許状を発行して都市に与えた権利です。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "皇帝や王が特許状を発行して都市に与えた権利です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "半円形アーチとは",
+        "assistant": "ロマネスク様式の天井に用いられるアーチです。",
+        "group": "previous_batch_retention_20261221",
+        "actual": "ロマネスク様式の天井に用いられるアーチです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "アッシュルとは",
+        "assistant": "アッシリア人が初期に都とした北メソポタミアの都市です。",
+        "group": "new_training_probe",
+        "actual": "アッシリア人が初期に都とした北メソポタミアの都市です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "クチャとは",
+        "assistant": "唐の安西都護府の拠点となった西域の都市です。",
+        "group": "new_training_probe",
+        "actual": "唐の安西都護府の拠点となった西域の都市です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "タミル人とは",
+        "assistant": "チョーラ朝を築いたドラヴィダ系の人々です。",
+        "group": "new_training_probe",
+        "actual": "チョーラ朝を築いたドラヴィダ系の人々です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ハノイとは",
+        "assistant": "唐の安南都護府の拠点となったベトナムの都市です。",
+        "group": "new_training_probe",
+        "actual": "唐の安南都護府の拠点となったベトナムの都市です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "パーンディヤ朝とは",
+        "assistant": "アショーカ王の平定を受けなかった南インドの王朝です。",
+        "group": "new_training_probe",
+        "actual": "アショーカ王の平定を受けなかった南インドの王朝です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ミノタウロスとは",
+        "assistant": "クレタの迷宮にいたとされる神話上の怪物です。",
+        "group": "new_training_probe",
+        "actual": "クレタの迷宮にいたとされる神話上の怪物です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "ヴィシュヌとは",
+        "assistant": "ヒンドゥー教で信仰される神の1つです。",
+        "group": "new_training_probe",
+        "actual": "ヒンドゥー教で信仰される神の1つです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "中国の浄土宗とは",
+        "assistant": "阿弥陀浄土信仰を説き、唐代に大成した仏教の一派です。",
+        "group": "new_training_probe",
+        "actual": "阿弥陀浄土信仰を説き、唐代に大成した仏教の一派です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "交利とは",
+        "assistant": "墨家が説いた相互の助け合いです。",
+        "group": "new_training_probe",
+        "actual": "墨家が説いた相互の助け合いです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "吏部とは",
+        "assistant": "唐の尚書省に属する六部の1つです。",
+        "group": "new_training_probe",
+        "actual": "唐の尚書省に属する六部の1つです。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "呉王夫差とは",
+        "assistant": "春秋時代に活躍した呉の王の1人です。",
+        "group": "new_training_probe",
+        "actual": "春秋時代に活躍した呉の王の1人です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "戒律主義とは",
+        "assistant": "十戒などの戒律を厳守し、常に神に感謝すべきだという考え方です。",
+        "group": "new_training_probe",
+        "actual": "十戒などの戒律を厳守し、常に神に感謝すべきだという考え方です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "晋の恵帝とは",
+        "assistant": "即位後に諸王が反乱を起こした晋の皇帝です。",
+        "group": "new_training_probe",
+        "actual": "即位後に諸王が反乱を起こした晋の皇帝です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "楚の荘王とは",
+        "assistant": "春秋時代に活躍した楚の有力な諸侯です。",
+        "group": "new_training_probe",
+        "actual": "春秋時代に活躍した楚の有力な諸侯です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "磨崖碑とは",
+        "assistant": "アショーカ王が仏法を崖に刻ませた碑文です。",
+        "group": "new_training_probe",
+        "actual": "アショーカ王が仏法を崖に刻ませた碑文です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "禅宗とは",
+        "assistant": "坐禅による修行を説く仏教の一派です。",
+        "group": "new_training_probe",
+        "actual": "坐禅による修行を説く仏教の一派です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "秦の穆公とは",
+        "assistant": "春秋時代に活躍した秦の有力な諸侯です。",
+        "group": "new_training_probe",
+        "actual": "春秋時代に活躍した秦の有力な諸侯です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "諸葛孔明とは",
+        "assistant": "劉備を補佐し、蜀の強大化を支えた宰相です。",
+        "group": "new_training_probe",
+        "actual": "劉備を補佐し、蜀の強大化を支えた宰相です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "越王勾践とは",
+        "assistant": "春秋時代に呉と争った越の王です。",
+        "group": "new_training_probe",
+        "actual": "春秋時代に呉と争った越の王です。",
+        "exact": true,
+        "digits_correct": true,
+        "format_ok": true,
+        "similarity": 1.0
+      },
+      {
+        "user": "雑徭とは",
+        "assistant": "租庸調などと共に課された、地方で働く義務です。",
+        "group": "new_training_probe",
+        "actual": "租庸調などと共に課された、地方で働く義務です。",
         "exact": true,
         "digits_correct": true,
         "format_ok": true,
@@ -5090,5 +5684,5 @@
       }
     ]
   },
-  "candidate_sha256": "643020da689719f2c676d2434489b7ff688023c15d858dfb74e2b8179c18066b"
+  "candidate_sha256": "b0ebf5eefe5fbd272b87ac1843005f8f79755c42e736db11827a2bf6925d177f"
 }
