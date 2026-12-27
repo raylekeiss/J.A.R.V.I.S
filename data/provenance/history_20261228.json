@@ -1,0 +1,299 @@
+{
+  "source_name": "質問返答生成用テキストデータ.txt",
+  "source_sha256": "502f0699124f40e7c5e73275dd017968d4299fae7469bc410d28f660edef8fd3",
+  "facts": [
+    {
+      "topic": "戒律主義",
+      "answer": "十戒などの戒律を厳守し、常に神に感謝すべきだという考え方です。",
+      "source_excerpt": "③「戒律主義」\nモーセが神から授かったとされる「十戒」をはじめ、常に神に感謝して戒律を厳守しなければならないという考え方。「パリサイ派」が代表的⇔イエス・キリストが批判",
+      "source_line": 427,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "ユダヤ人の離散",
+      "answer": "ユダヤ人が帰還者とペルシアに住み続ける人々に分かれたことです。",
+      "source_excerpt": "◆「バビロン捕囚」がもたらしたこと◆\n①「律法」の確立･･･新バビロニアの文化に埋もれないようにユダヤ文化を確立させよう\n\t\t　　　　⇒シナゴーグの原型（学び・祈る）\n②「離散」の開始･･･アケメネス朝に開放された後、イェルサレムに帰ったユダヤ人、そのまま\n　　　　　　　　　　ペルシアに住み続けたユダヤ人に分裂。改宗した信徒も多い。",
+      "aliases": [
+        "離散",
+        "ディアスポラ"
+      ],
+      "source_line": 432,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "アッシュル",
+      "answer": "アッシリア人が初期に都とした北メソポタミアの都市です。",
+      "source_excerpt": "▽アッシリア人\n　前２０００年ごろ、北メソポタミアの「アッシュル」を都に建国。前１５世紀には「ミタンニ王国」に従属していたが、独立後に強力な軍事国家を形成し、「ティグラトピレセル3世」の時代にオリエント世界を統一する一大帝国（世界帝国）を築いた。",
+      "source_line": 482,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "ミノタウロス",
+      "answer": "クレタの迷宮にいたとされる神話上の怪物です。",
+      "source_excerpt": "「クレタ文明(前２０Ｃ〜前１５Ｃ)」：民族系統不明\n〇「エヴァンズ」…文明の発見者\n　「ミノタウロス」という怪物が迷宮にいて、それを倒したという神話を手がかりに、18～19世紀のイギリスの考古学者「エヴァンズ」が発掘しました。",
+      "source_line": 514,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "パーンディヤ朝",
+      "answer": "アショーカ王の平定を受けなかった南インドの王朝です。",
+      "source_excerpt": "◆「アショーカ王（前２６８～２３２）の政治」◆　　※最盛期\n　三代の王、「アショーカ」はインド全土（南インド「パーンディヤ朝」を除く）を平定しました。アショーカは戦いの中で多くの人々を殺してきたことから、「戦いによる勝利は真の勝利ではない。「ダルマ（仏法）」による勝利こそ真の勝利である」といい、仏教に帰依しました。",
+      "source_line": 652,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "磨崖碑",
+      "answer": "アショーカ王が仏法を崖に刻ませた碑文です。",
+      "source_excerpt": "◆「アショーカ王（前２６８～２３２）の政治」◆　　※最盛期\n　三代の王、「アショーカ」はインド全土（南インド「パーンディヤ朝」を除く）を平定しました。アショーカは戦いの中で多くの人々を殺してきたことから、「戦いによる勝利は真の勝利ではない。「ダルマ（仏法）」による勝利こそ真の勝利である」といい、仏教に帰依しました。\n\n\n「アショーカ王」は仏教理念＝法（ダルマ）に基づく政治を実施した。\n①「磨崖碑」・「石柱碑」\n　「ダルマ」を石柱や崖に刻む。現在のインドの国旗にも用いられるモチーフ。",
+      "aliases": [
+        "摩崖碑"
+      ],
+      "source_line": 652,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "ハノイ",
+      "answer": "唐の安南都護府の拠点となったベトナムの都市です。",
+      "source_excerpt": "▽都護府\n「安東都護府」(高句麗滅亡後の朝鮮半島。拠点は「平壌」)\n「安西都護府」(西域。拠点は「クチャ」。吐蕃に滅ぼされる)\n「安南都護府」(ベトナム。拠点は「ハノイ」。南詔に滅ぼされる)：阿倍仲麻呂",
+      "source_line": 1327,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "タミル人",
+      "answer": "チョーラ朝を築いたドラヴィダ系の人々です。",
+      "source_excerpt": "◆『チョーラ朝』(前3〜13世紀)◆\n最盛期に貿易で繁栄していた「シュリーヴイジャヤ王国」へ遠征し打撃を与え、中国への貿易ルートを確保。「ドラヴィダ系」「タミル人」の国家。「タミル語」を使用。",
+      "source_line": 702,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "タミル語",
+      "answer": "チョーラ朝で使われた言語です。",
+      "source_excerpt": "◆『チョーラ朝』(前3〜13世紀)◆\n最盛期に貿易で繁栄していた「シュリーヴイジャヤ王国」へ遠征し打撃を与え、中国への貿易ルートを確保。「ドラヴィダ系」「タミル人」の国家。「タミル語」を使用。",
+      "source_line": 702,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "ヴィシュヌ",
+      "answer": "ヒンドゥー教で信仰される神の1つです。",
+      "source_excerpt": "③「ヒンドゥー教」の定着\n　今までは仏教中心でしたが、この時代から「バラモン教」や「仏教」 を融合した新しい宗教がインドで栄えます。開祖はおらず、積み重ねられた信仰の集合体です。\n▽特徴\n・教典：『マヌ法典』\n・「ヴァルナ制度」を肯定\n・「多神教」＝様々な神の存在(3000以上)。「ブラフマー」「ヴィシュヌ」「シヴァ」など。",
+      "aliases": [
+        "ヴィシュヌ神"
+      ],
+      "source_line": 719,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "渭水",
+      "answer": "周の都がほとりに置かれた川です。",
+      "source_excerpt": "「周王朝」（前１１Ｃ～前２５６年）\n〇周の都「鎬京→洛邑」※鎬京はのちの長安、現在の西安\n　都は「渭水」という川のほとりで、その周辺は「漢中」と呼ばれ、古代中国ではあらゆるものの中心とされた。",
+      "source_line": 837,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "楚の荘王",
+      "answer": "春秋時代に活躍した楚の有力な諸侯です。",
+      "source_excerpt": "「尊王攘夷」を唱えた諸侯を「覇者」と呼び、有力諸侯を「春秋の五覇」と呼ぶ。\n▽「春秋の五覇」\n　「斉の桓公」「晋の文公」「楚の荘王」「越王勾践」「呉王夫差」「呉王闔閭」「秦の穆公」「宋の襄公」などが春秋時代に中原で活躍した。\n　※「呉」と「越」の抗争は「呉越同舟（ライバルが協力すること）」や「臥薪嘗胆（目的達成のために苦労に耐えること）」の故事成語でも知られる。",
+      "aliases": [
+        "荘王"
+      ],
+      "source_line": 880,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "越王勾践",
+      "answer": "春秋時代に呉と争った越の王です。",
+      "source_excerpt": "「尊王攘夷」を唱えた諸侯を「覇者」と呼び、有力諸侯を「春秋の五覇」と呼ぶ。\n▽「春秋の五覇」\n　「斉の桓公」「晋の文公」「楚の荘王」「越王勾践」「呉王夫差」「呉王闔閭」「秦の穆公」「宋の襄公」などが春秋時代に中原で活躍した。\n　※「呉」と「越」の抗争は「呉越同舟（ライバルが協力すること）」や「臥薪嘗胆（目的達成のために苦労に耐えること）」の故事成語でも知られる。",
+      "aliases": [
+        "勾践"
+      ],
+      "source_line": 880,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "呉王夫差",
+      "answer": "春秋時代に活躍した呉の王の1人です。",
+      "source_excerpt": "「尊王攘夷」を唱えた諸侯を「覇者」と呼び、有力諸侯を「春秋の五覇」と呼ぶ。\n▽「春秋の五覇」\n　「斉の桓公」「晋の文公」「楚の荘王」「越王勾践」「呉王夫差」「呉王闔閭」「秦の穆公」「宋の襄公」などが春秋時代に中原で活躍した。\n　※「呉」と「越」の抗争は「呉越同舟（ライバルが協力すること）」や「臥薪嘗胆（目的達成のために苦労に耐えること）」の故事成語でも知られる。",
+      "aliases": [
+        "夫差"
+      ],
+      "source_line": 880,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "呉王闔閭",
+      "answer": "春秋時代に活躍した呉の王の1人です。",
+      "source_excerpt": "「尊王攘夷」を唱えた諸侯を「覇者」と呼び、有力諸侯を「春秋の五覇」と呼ぶ。\n▽「春秋の五覇」\n　「斉の桓公」「晋の文公」「楚の荘王」「越王勾践」「呉王夫差」「呉王闔閭」「秦の穆公」「宋の襄公」などが春秋時代に中原で活躍した。\n　※「呉」と「越」の抗争は「呉越同舟（ライバルが協力すること）」や「臥薪嘗胆（目的達成のために苦労に耐えること）」の故事成語でも知られる。",
+      "aliases": [
+        "闔閭"
+      ],
+      "source_line": 880,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "秦の穆公",
+      "answer": "春秋時代に活躍した秦の有力な諸侯です。",
+      "source_excerpt": "「尊王攘夷」を唱えた諸侯を「覇者」と呼び、有力諸侯を「春秋の五覇」と呼ぶ。\n▽「春秋の五覇」\n　「斉の桓公」「晋の文公」「楚の荘王」「越王勾践」「呉王夫差」「呉王闔閭」「秦の穆公」「宋の襄公」などが春秋時代に中原で活躍した。\n　※「呉」と「越」の抗争は「呉越同舟（ライバルが協力すること）」や「臥薪嘗胆（目的達成のために苦労に耐えること）」の故事成語でも知られる。",
+      "aliases": [
+        "穆公"
+      ],
+      "source_line": 880,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "宋の襄公",
+      "answer": "春秋時代に活躍した宋の有力な諸侯です。",
+      "source_excerpt": "「尊王攘夷」を唱えた諸侯を「覇者」と呼び、有力諸侯を「春秋の五覇」と呼ぶ。\n▽「春秋の五覇」\n　「斉の桓公」「晋の文公」「楚の荘王」「越王勾践」「呉王夫差」「呉王闔閭」「秦の穆公」「宋の襄公」などが春秋時代に中原で活躍した。\n　※「呉」と「越」の抗争は「呉越同舟（ライバルが協力すること）」や「臥薪嘗胆（目的達成のために苦労に耐えること）」の故事成語でも知られる。",
+      "aliases": [
+        "襄公"
+      ],
+      "source_line": 880,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "交利",
+      "answer": "墨家が説いた相互の助け合いです。",
+      "source_excerpt": "③「墨家」【墨子】\n「仁」や「礼」を説く儒教を批判し、無差別な愛である「兼愛」や反戦平和のための「非攻」、相互の助け合いである「交利」を説きました。",
+      "source_line": 924,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "信賞必罰",
+      "answer": "商鞅が秦の変法で確立した制度です。",
+      "source_excerpt": "▽秦が強くなった理由\n孝公の時に、法家の「商鞅」が変法と呼ばれる改革に成功し、「信賞必罰」の制度を確立させたからです。商鞅は封建制を廃止して諸侯から権力を取り上げ、郡や県という行政区分を設置しました。",
+      "source_line": 952,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "関羽",
+      "answer": "劉備を補佐し、蜀の強大化を支えた将軍です。",
+      "source_excerpt": "「三国時代(２２０〜２８０)②」\n「蜀(２２１〜２６３)」 : 三国志では「義」にあつい主人公の国\n〇都:「成都」(四川省)\n　蜀の「劉備」は魏の皇帝を簒奪者として認めず、自らが後漢の皇帝を継ぐ者であるとして皇帝を自称しました。「宰相」の「諸葛孔明」や将軍の「関羽」、「張飛」などの補佐のもとで「蜀」を強大化しました。しかし、劉備や優秀な家臣の死後、「魏」に滅ぼされました。",
+      "source_line": 1139,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "張飛",
+      "answer": "劉備を補佐し、蜀の強大化を支えた将軍です。",
+      "source_excerpt": "「三国時代(２２０〜２８０)②」\n「蜀(２２１〜２６３)」 : 三国志では「義」にあつい主人公の国\n〇都:「成都」(四川省)\n　蜀の「劉備」は魏の皇帝を簒奪者として認めず、自らが後漢の皇帝を継ぐ者であるとして皇帝を自称しました。「宰相」の「諸葛孔明」や将軍の「関羽」、「張飛」などの補佐のもとで「蜀」を強大化しました。しかし、劉備や優秀な家臣の死後、「魏」に滅ぼされました。",
+      "source_line": 1139,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "諸葛孔明",
+      "answer": "劉備を補佐し、蜀の強大化を支えた宰相です。",
+      "source_excerpt": "「三国時代(２２０〜２８０)②」\n「蜀(２２１〜２６３)」 : 三国志では「義」にあつい主人公の国\n〇都:「成都」(四川省)\n　蜀の「劉備」は魏の皇帝を簒奪者として認めず、自らが後漢の皇帝を継ぐ者であるとして皇帝を自称しました。「宰相」の「諸葛孔明」や将軍の「関羽」、「張飛」などの補佐のもとで「蜀」を強大化しました。しかし、劉備や優秀な家臣の死後、「魏」に滅ぼされました。",
+      "aliases": [
+        "諸葛亮",
+        "孔明"
+      ],
+      "source_line": 1139,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "晋の恵帝",
+      "answer": "即位後に諸王が反乱を起こした晋の皇帝です。",
+      "source_excerpt": "「晋（２６５〜３１６）」 ＆「五胡十六国（３０４～４３９）」\n〇八王の乱(290〜306)\n　「武帝」は「封王の制」によって一族を「王」に命じて軍事権を与えて支配させました。しかし、諸王は皇帝に従わず、「恵帝」が即位すると、反乱を起こしました。\n　八王の乱は晋に鎮圧されましたが、反乱の際、諸王は国境外にいる周辺異民族の力を借りて争っていました。その一つ「匈奴」が首都「洛陽」、「長安」を占領して晋を滅ぼします。",
+      "aliases": [
+        "恵帝",
+        "晋の惠帝"
+      ],
+      "source_line": 1176,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "雑徭",
+      "answer": "租庸調などと共に課された、地方で働く義務です。",
+      "source_excerpt": "　　土地を支給された者には「❶租・庸・調」(税制)「❷府兵制」(微兵制)が課せられた。\n❶「租・庸・調」\n「租(農産物)」「庸(織物=20日の役の代わり)」・「調(絹・綿・麻)」をおさめる制度。\n※他に、中央で働く「役(えき)」、地方で働く「雑徭(ぞうよう)」という義務があり。",
+      "source_line": 1288,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "吏部",
+      "answer": "唐の尚書省に属する六部の1つです。",
+      "source_excerpt": "②「三省・六部」⋯中央行政機関の設置\n『三省』(「中書省」「門下省」「尚書省」)\n「中書省」:皇帝の詔勅を作成。\n「門下省」:審議(封駁という拒否権を持つ)\n「尚書省」:実施→「六部」\n『六部』(「吏部」「戸部」「礼部」「兵部」「刑部」「工部」)\n　「尚書省」に属する行政機関。例えば詔勅の内容が軍事関係であれば「兵部」、土木工事であれば「工部」が担当。Q:科挙はどこ担当？→A：　　　　　　",
+      "source_line": 1314,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "第2バチカン公会議",
+      "answer": "1962年に始まったカトリックの公会議です。",
+      "source_excerpt": "※カトリックの長であるローマ教皇は「第2バチカン公会議」において「キリスト教以外の諸宗教に対する教会の態度についての宣言④」を発表し、「（キリストの死を）当時と今日のユダヤ人すべてに無差別に負わせることはできません。ユダヤ人は神から排斥された者とか、呪われた者とか、あたかも聖書から結論されるかのようにいってはなりません。」と発表していますが、この公会議が開催されたのは、第二次大戦終結からおよそ20年後の1962年のことでした。",
+      "aliases": [
+        "第二バチカン公会議"
+      ],
+      "source_line": 445,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "クチャ",
+      "answer": "唐の安西都護府の拠点となった西域の都市です。",
+      "source_excerpt": "▽都護府\n「安東都護府」(高句麗滅亡後の朝鮮半島。拠点は「平壌」)\n「安西都護府」(西域。拠点は「クチャ」。吐蕃に滅ぼされる)",
+      "source_line": 1327,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "禅宗",
+      "answer": "坐禅による修行を説く仏教の一派です。",
+      "source_excerpt": "〇各宗派\n①「禅宗」の成立\n　坐禅による修行を説いた仏教で、北朝のときに来朝した「達磨」が開祖といわれる仏教の一派。",
+      "source_line": 1445,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    },
+    {
+      "topic": "中国の浄土宗",
+      "answer": "阿弥陀浄土信仰を説き、唐代に大成した仏教の一派です。",
+      "source_excerpt": "〇各宗派\n①「禅宗」の成立\n　坐禅による修行を説いた仏教で、北朝のときに来朝した「達磨」が開祖といわれる仏教の一派。\n②「浄土宗」の成立\n　阿弥陀浄土信仰を説いた仏教で、東晋の「慧遠」が開祖で、唐の時代に大成した仏教の一派。",
+      "aliases": [
+        "浄土宗"
+      ],
+      "source_line": 1445,
+      "evidence_status": "quoted_source_requires_semantic_review",
+      "semantic_review": "Answer supported by the quoted excerpt; reviewed before training."
+    }
+  ],
+  "files": [
+    "inbox/history_20261228_01_290.jsonl"
+  ],
+  "semantic_review": {
+    "completed": true,
+    "method": "Each of the 29 answers was compared with its exact excerpt in the supplied world-history print. Only the supported portions of each excerpt enter answers; surrounding statements are not automatically endorsed. No external factual additions. Source wording suggesting legendary narratives remains explicitly attributed to the named work.",
+    "source_access": "Existing workspace copy of the user-provided print, identified by source hash.",
+    "excluded_existing_aliases": [
+      "石柱碑 is already covered",
+      "アーンドラ朝 is already covered by サータヴァーハナ朝",
+      "丁男 is already covered"
+    ],
+    "excluded_uncertain_items": [
+      "師升 and the gold seal: chronology and recipient are conflated in the print; excluded",
+      "東匈奴 and the equation of 北匈奴 with フン族: uncertain statements; excluded",
+      "漢中 near the Zhou capital: questionable geographic statement; excluded",
+      "ゼロ derived from 空: causal claim in the print is uncertain; excluded"
+    ]
+  }
+}
